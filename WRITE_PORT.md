@@ -13,7 +13,10 @@ paths, adb and the phone serials are listed there and are NOT repeated here.
 - Standalone SDL2 app for learning to WRITE characters: the app shows the
   stroke skeleton (LEARN) or nothing (QUIZ), the user draws each stroke with a
   finger, each stroke is graded against Make Me a Hanzi median data.
-- Single C++ file: `write_sdl.cpp` (~1800 lines). It deliberately carries its
+  The default flow is the **block of 15 characters** (§3), the sibling of the
+  quiz app's block mode; the older free-practice flow lives on behind
+  `CM_WRITE_FREE=1`.
+- Single C++ file: `write_sdl.cpp` (~2150 lines). It deliberately carries its
   OWN copy of the render/font-atlas/frame-dump blocks from `input_sdl2.cpp`
   and shares NO code with the quiz engine — changes to one app never break
   the other.
@@ -40,6 +43,37 @@ paths, adb and the phone serials are listed there and are NOT repeated here.
   words with all characters present in write_data.txt form the pool.
 
 ## 3. Modes and screen flow
+
+### BLOCK MODE (the default — the quiz app's block-of-15, for drawing)
+
+- A block is **15 characters, chosen and frozen at block start**
+  (`build_block`): ~30% new (`10*(nnew+1) <= 3*slots`), new characters
+  sorted by fewest strokes first, seen characters by worst record
+  (`g_fail*3 - g_ok`, the same score `worst_char_of` uses); each word
+  contributes its worst-recorded character, characters dedupe across the
+  block, and a pool smaller than 15 just drills what exists.
+- **Splits are off** (`g_qsplit=false` always): the whole character is
+  drawn in one 米字格. There are no buttons; the top row shows
+  `block N  pos/15  QUIZ|LEARN`.
+- Every question starts **QUIZ** (blank box). Draw all strokes right →
+  counted, move to the next character. **One wrong stroke** tallies a
+  miss for that character and demotes it to **LEARN** (skeleton shown,
+  strokes restart at 1); mistakes while learning are not tallied. When
+  the learned character is finally drawn right, the **whole pass restarts
+  at question 1** (all characters back in QUIZ; `g_learn` is exactly that
+  demotion flag).
+- The block ends on one clean pass of all 15 → `finish_block`: per
+  character `ok += ncorrect` if `ncorrect > nwrong` (else no ok credit —
+  "weak"), `fail += nwrong`, then **ONE `write_status()`** — wstatus.txt
+  is touched ONLY here, so an interrupted block leaves no trace. Then
+  the **recap screen** (every character, pinyin, ok/again + tally); any
+  tap freezes and starts the next block.
+- stderr test hooks: `wblock no= chars= new=`, `wbdone no= pass= weak=`,
+  and one `WRECAP|char|pinyin|ok|again|c/t` line per character.
+- `CM_WBLOCK_MAX=n`: the app quits (rc 0) after block n's recap frame is
+  painted.
+
+### FREE MODE (`CM_WRITE_FREE=1` — the original flow, kept for wdriver)
 
 - Buttons (top row, computed in `compute_layout`): `LEARN|QUIZ` (skeleton
   shown or not), `SPLIT ON|OFF` (component mode), `NEXT`.
@@ -70,13 +104,18 @@ All tolerances are percent of the character box width, per the design notes.
 - Build: `cmake -DBUILD_SDL_PC=ON <repo>` then `make write_sdl`
   (desktop exe; Android uses the `chinesewrite_sdl` shared lib instead).
 - Hooks (env): `CM_WINDOW=WxH`, `CM_SEED=n` (deterministic question order),
-  `CM_STATE_FILE=f` (state line rewritten every repaint),
+  `CM_STATE_FILE=f` (state line rewritten every repaint — atomically via
+  `.tmp`+rename, so drivers never see a torn line),
   `CM_KEYS_FILE=f` (scripted commands), `CM_DUMP_DIR=d` (frame PNGs),
-  `CM_MAXFRAMES=n`.
+  `CM_MAXFRAMES=n`, `CM_WRITE_FREE=1` (free mode),
+  `CM_WBLOCK_MAX=n` (block mode: exit after block n's recap).
 - State line (single line, space-separated fields):
-  `WAIT seq=N phase=draw|pick|done stroke=i/n comp=c/k frame=F box=x,y,s
+  `WAIT seq=N phase=draw|pick|done|recap stroke=i/n comp=c/k frame=F box=x,y,s
   mode=learn|quiz split=on|off ok=T fail=F word= char= pinyin=
-  [pick=i/k cands=女@x,y,s;...]` — `comp=0/0` means whole-char mode; `box` is
+  [pick=i/k cands=女@x,y,s;...] [block=N pos=P/15 restarts=R]` —
+  `comp=0/0` means whole-char mode; in block mode `split=off` always and
+  the bracketed block fields appear (`N` = `g_block_no+1`, so the recap of
+  block N already reads `block=N+1`); `box` is
   the sub-box the user must draw in (the driver mirrors the app's Mapper math
   from it, y is flipped: `sc=0.88*s/max(dx,dy)`).
 - Keys file commands: `@WAIT substr` (blocks until the state line contains
@@ -84,11 +123,20 @@ All tolerances are percent of the character box width, per the design notes.
   `@TAP x,y`, `@STROKE x,y x,y ...` (injected through the same capture +
   grading path as a finger), `@QUIT` (writes wstatus.txt, exits 0).
 - Driver: `python3 tools/wdriver.py [--seed N] [--dump]` — 22 scripted checks
-  (whole-char exact strokes, reversed/too-short rejection + recovery, split
+  of FREE MODE (it pins `CM_WRITE_FREE=1`): whole-char exact strokes,
+  reversed/too-short rejection + recovery, split
   pick order + per-component drawing, QUIZ toggle, NEXT counter preservation,
-  wstatus rows). Runs against any seed: `--seed 42|7|2024` all pass.
+  wstatus rows. Runs against any seed: `--seed 42|7|2024` all pass.
   It pkills stale instances first and always reaps its child (a leftover
   instance races on the same state/keys paths).
+- Block-mode driver: `python3 tools/wblockdriver.py` — 60 checks: mirrors
+  `build_block` in python and asserts the frozen 15-char order end-to-end
+  (empty wstatus → the 15 simplest fresh chars; block 2 = shared worst-record
+  chars + fresh ones), exact-stroke clean pass → recap, reversed stroke →
+  `mode=learn` + stroke restart → learned → `pos=1/15 restarts=1`, wstatus
+  written only at block end (weak char ends `ok=1 fail=1`), the `wblock`/
+  `wbdone`/`WRECAP` stderr hooks, `CM_WBLOCK_MAX` exit after the recap, and
+  a second run where `@QUIT` mid-block leaves wstatus.txt byte-identical.
 - Debug build: `-DCMAKE_CXX_FLAGS=-DCM_DEBUG` adds stderr logs of every keys
   line, tap hit-test, stroke injection and grade verdict.
 

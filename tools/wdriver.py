@@ -78,6 +78,9 @@ env.update({
     "CM_SEED": args.seed,
     "CM_KEYS_FILE": KEYS,
     "CM_STATE_FILE": STATE,
+    # this driver exercises the ORIGINAL free-practice flow (buttons, split,
+    # per-character status); block mode has its own driver: wblockdriver.py
+    "CM_WRITE_FREE": "1",
 })
 if args.dump:
     os.makedirs(os.path.join(RUN, "frames"))
