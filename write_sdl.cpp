@@ -12,14 +12,17 @@
 //
 // Top buttons: LEARN/QUIZ (show the stroke skeleton or not), SPLIT on/off
 // Modes:
-//  * BLOCK MODE (the default): 15 characters at a time, exactly like the
-//    quiz app's block-of-15. Splits are off, the whole character is drawn
+//  * BLOCK MODE (the default): WBLOCK_SIZE characters at a time (the quiz
+//    app's block-of-15 idea at a smaller size: 6). Splits are off, the
+//    whole character is drawn
 //    in one 米字格. Every character starts as QUIZ (no skeleton): draw it
 //    right and it counts, move on. One wrong stroke demotes that character
 //    to LEARN (skeleton shown) until it is drawn right once, then the whole
-//    pass of 15 restarts. The block ends on one clean pass; wstatus.txt is
+//    pass restarts. The block ends on one clean pass; wstatus.txt is
 //    written ONLY then, one tally per character, an interrupted block
-//    leaves no trace. CM_WRITE_FREE=1 restores the old free flow below.
+//    leaves no trace. The prompt shows ONLY the pinyin and the English of
+//    the source word (never the character) so it must be recalled, not
+//    copied. CM_WRITE_FREE=1 restores the old free flow below.
 //  * FREE MODE (CM_WRITE_FREE=1): the original flow - LEARN (skeleton) or
 //    QUIZ (blank) whole-character drawing, optional SPLIT mode: tap the
 //    components in writing order, then draw each one inside its own sub
@@ -836,7 +839,11 @@ static void load_words(const char* path)
 		if(bar == std::string::npos) continue;
 		Word w;
 		w.cn = s.substr(0, bar);
-		w.en = s.substr(bar + 1);
+		// format is chinese|english|pinyin(optional): the prompt should
+		// carry the english field ONLY, never the (3rd-field) pinyin run
+		std::string rest = s.substr(bar + 1);
+		size_t bar2 = rest.find('|');
+		w.en = bar2 == std::string::npos ? rest : rest.substr(0, bar2);
 		std::vector<std::string> cs = utf8_chars(w.cn);
 		for(size_t i = 0; i < cs.size(); ++i)
 			if(utf8_is_han(cs[i]) && g_chars.count(cs[i])) w.hanzi.push_back(cs[i]);
@@ -949,21 +956,23 @@ static const int BTN_MODE = 0, BTN_SPLIT = 1, BTN_NEXT = 2;
 // ---------------------------------------------------------------------------
 // BLOCK MODE (the default; CM_WRITE_FREE=1 restores the old free flow)
 //
-// Exactly the quiz app's block-of-15 idea, applied to drawing:
-//   * a block is 15 characters, chosen and FROZEN at block start
+// The quiz app's block idea, applied to drawing (smaller block: 6):
+//   * a block is WBLOCK_SIZE characters, chosen and FROZEN at block start
 //     (~30% new: simplest first; seen characters with the worst record lead)
 //   * splits are off: the whole character is drawn in one 米字格
+//   * the prompt shows ONLY pinyin + the source word's English, never the
+//     character itself, so the character must be recalled from sound+meaning
 //   * every question starts as QUIZ (no skeleton); finish the character and
 //     it counts, move on to the next one of the block
 //   * one wrong stroke -> this character is demoted to LEARN (skeleton up)
 //     and practised until it is drawn right once; mistakes while learning
 //     are not counted. Then the whole pass restarts at question 1
-//   * the block ends on one clean pass of all 15
+//   * the block ends on one clean pass of all WBLOCK_SIZE
 //   * wstatus.txt is touched ONLY at block end: every character receives its
 //     block tally in one write; an interrupted block leaves no trace
 // ---------------------------------------------------------------------------
 
-static const size_t WBLOCK_SIZE = 15;
+static const size_t WBLOCK_SIZE = 6;   // characters per block (quiz app uses 15)
 static bool g_blockmode = true;
 static size_t g_wblock_limit = 0;         // CM_WBLOCK_MAX test hook
 
@@ -1404,10 +1413,32 @@ static std::string worst_char_of(const Word& w)
 	return best;
 }
 
-// choose (and freeze) the next 15 characters, same shape as the quiz app's
-// block selection: about 30% new characters, new ones simplest (fewest
-// strokes) first, seen ones in order of worst record; a word contributes its
-// worst-recorded character, characters dedupe across the block
+// display-only hint for a character: the word containing it whose English
+// is SHORTEST, so the prompt carries one tight gloss ("done", not a whole
+// sentence). Selection does not use this; only the drawn prompt does.
+static Word hint_word_for(const std::string& ch)
+{
+	Word best;
+	bool found = false;
+	for(size_t wi = 0; wi < g_words.size(); ++wi)
+	{
+		const Word& w = g_words[wi];
+		if(w.en.empty()) continue;
+		bool has = false;
+		for(size_t i = 0; i < w.hanzi.size() && !has; ++i)
+			if(w.hanzi[i] == ch) has = true;
+		if(!has) continue;
+		if(!found || w.en.size() < best.en.size()) { best = w; found = true; }
+	}
+	return best;
+}
+
+// choose (and freeze) the next WBLOCK_SIZE characters, same shape as the
+// quiz app's block selection: about 30% new characters, new ones simplest
+// (fewest strokes) first, seen ones in order of worst record; a word
+// contributes its worst-recorded character, characters dedupe across the
+// block. BlockItem.word is ONLY the display hint (shortest english), so the
+// prompt stays a one-word gloss instead of the selecting sentence.
 static void build_block(void)
 {
 	g_block.clear();
@@ -1448,7 +1479,8 @@ static void build_block(void)
 					const Cand& c = fresh[fi++];
 					inch.insert(c.ch);
 					BlockItem it;
-					it.word = g_words[c.wi]; it.ch = c.ch; it.cd = &g_chars[c.ch];
+					it.word = hint_word_for(c.ch);
+					it.ch = c.ch; it.cd = &g_chars[c.ch];
 					it.ncorrect = it.nwrong = 0;
 					g_block.push_back(it);
 					++nnew;
@@ -1463,7 +1495,8 @@ static void build_block(void)
 					const Cand& c = stale[si++];
 					inch.insert(c.ch);
 					BlockItem it;
-					it.word = g_words[c.wi]; it.ch = c.ch; it.cd = &g_chars[c.ch];
+					it.word = hint_word_for(c.ch);
+					it.ch = c.ch; it.cd = &g_chars[c.ch];
 					it.ncorrect = it.nwrong = 0;
 					g_block.push_back(it);
 					pushed = true;
@@ -1787,14 +1820,29 @@ static void draw_scene(void)
 			g_w / 2, m + bh / 2, hpx);
 	}
 
-	// info line (character + reading) and the source word, above the box
+	// prompt above the box. In BLOCK MODE the character itself is never
+	// drawn while the user is writing (that would let them copy it): they
+	// get only the pinyin and the English of the source word, so they must
+	// recall the character from meaning + sound. Free mode keeps the full
+	// "character + reading" head line and the bilingual source word.
 	std::string py;
 	std::unordered_map<std::string, std::string>::iterator p = g_pinyin.find(g_qchar);
 	if(p != g_pinyin.end()) py = p->second;
 	int info_px = std::max(40, std::min(110, g_w / 11));
-	std::string head = g_qchar + (py.empty() ? "" : "  " + py);
-	draw_text_centered(head, COL_TEXT, g_w / 2, g_box.y - info_px - 10, info_px);
+	if(g_blockmode)
 	{
+		// pinyin only; fall back to the english if a character has no pinyin
+		std::string head = !py.empty() ? py : g_qword.en;
+		draw_text_centered(head, COL_TEXT, g_w / 2, g_box.y - info_px - 10, info_px);
+		std::string wl = g_qword.en;
+		int wpx = std::max(22, std::min(48, g_w / 26));
+		wpx = fit_px(wl, g_w - 24, wpx);
+		draw_text_centered(wl, COL_DIM, g_w / 2, g_box.y - 12, wpx);
+	}
+	else
+	{
+		std::string head = g_qchar + (py.empty() ? "" : "  " + py);
+		draw_text_centered(head, COL_TEXT, g_w / 2, g_box.y - info_px - 10, info_px);
 		std::string wl = g_qword.cn + "  -  " + g_qword.en;
 		int wpx = std::max(22, std::min(48, g_w / 26));
 		wpx = fit_px(wl, g_w - 24, wpx);

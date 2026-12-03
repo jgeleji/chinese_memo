@@ -2,15 +2,15 @@
 # ---------------------------------------------------------------------------
 # wblockdriver.py - scripted headless test driver for write_sdl BLOCK MODE
 #
-# Exercises the block-of-15 flow end to end (the free-practice flow is the
+# Exercises the block-of-6 flow end to end (the free-practice flow is the
 # domain of wdriver.py, which pins CM_WRITE_FREE=1):
-#   - empty wstatus: block 1 must be the 15 simplest fresh characters (mirror
+#   - empty wstatus: block 1 must be the 6 simplest fresh characters (mirror
 #     of build_block(): ~30% new, fewest-strokes first, worst-record first)
 #   - a whole clean pass: exact strokes through the Mapper mirror, one recap
 #     per block, wstatus written ONLY at block end (one row per char)
 #   - a mistake: reversed stroke at some position -> QUIZ demotes to LEARN
 #     (mode=learn, strokes restart), the char is then learned, and the whole
-#     pass restarts at question 1 (pos=1/15 restarts=1); second pass exact
+#     pass restarts at question 1 (pos=1/6 restarts=1); second pass exact
 #   - block verdicts: failed char ends with ok=1 fail=1 (weak: no ok credit),
 #     the other 14 with ok=2, the fresh ones with ok=1
 #   - CM_WBLOCK_MAX=2: the app exits right after block 2's recap is painted
@@ -110,7 +110,10 @@ atexit.register(reap)
 
 # ---------------------------------------------------------------------------
 # app data + the same selection math build_block() uses (write_sdl.cpp)
+# NB: WBLOCK_SIZE in the app (chars per block); change both together
 # ---------------------------------------------------------------------------
+WB = 6
+
 chars = {}
 with open(os.path.join(RUN, "write_data.txt"), encoding="utf-8") as fh:
     for line in fh:
@@ -163,7 +166,7 @@ def build_block(ok, fail):
     fresh.sort(key=lambda t: t[1])          # stable, fewest strokes first
     stale.sort(key=lambda t: -t[2])         # stable, worst record first
     inch, fi, si, slots, nnew, blk = set(), 0, 0, 0, 0, []
-    while len(blk) < 15:
+    while len(blk) < WB:
         slots += 1
         take_new = fi < len(fresh) and (not stale or 10 * (nnew + 1) <= 3 * slots)
         pushed = False
@@ -309,33 +312,33 @@ st = wait_state("WAIT seq=", "first state line")
 check(st.get("phase") == "draw", "block mode starts in draw (no pick/split)")
 check(st.get("split") == "off", "splits are off in block mode")
 check(st.get("mode") == "quiz", "a fresh question starts in QUIZ")
-check(st.get("block") == "1" and st.get("pos") == "1/15"
+check(st.get("block") == "1" and st.get("pos") == "1/%d" % WB
       and st.get("restarts") == "0", "state carries block fields (%s)"
       % st.get("block"))
 
 exp_b1, new_b1 = build_block({}, {})
-check(len(exp_b1) == 15 and new_b1 == 15,
-      "block1 is 15 fresh chars (new=%d)" % new_b1)
+check(len(exp_b1) == WB and new_b1 == WB,
+      "block1 is %d fresh chars (new=%d)" % (WB, new_b1))
 
 print("== block 1 clean pass (exact strokes)")
 got_b1 = []
-for pos in range(15):
+for pos in range(WB):
     st = wait_state("phase=draw", "block1 question %d" % (pos + 1))
-    check(st.get("char") == exp_b1[pos] and st.get("pos") == "%d/15" % (pos + 1),
+    check(st.get("char") == exp_b1[pos] and st.get("pos") == "%d/%d" % (pos + 1, WB),
           "block1 q%d = %s" % (pos + 1, exp_b1[pos]))
     got_b1.append(st["char"])
     st = draw_char_done(st["char"])
 check(got_b1 == exp_b1, "block1 frozen order drawn completely")
 
 st = wait_state("phase=recap", "block1 recap")
-check(st.get("pos") == "15/15" and st.get("restarts") == "0",
+check(st.get("pos") == "%d/%d" % (WB, WB) and st.get("restarts") == "0",
       "recap after one clean pass, zero restarts")
 
-# wstatus: written at block end, exactly 15 rows, one ok per char
+# wstatus: written at block end, exactly WB rows, one ok per char
 rows = [l.rstrip("\n").split("|") for l in open(os.path.join(RUN, "wstatus.txt"),
                                                 encoding="utf-8")
         if not l.startswith("#") and l.strip()]
-check(len(rows) == 15, "block1 wrote exactly 15 wstatus rows")
+check(len(rows) == WB, "block1 wrote exactly %d wstatus rows" % WB)
 check(all(r[0] in exp_b1 and r[2] == "1" and r[3] == "0" for r in rows),
       "block1 rows carry the block tallies (ok=1 fail=0)")
 
@@ -350,7 +353,7 @@ st = cur()
 send("@TAP %d,%d" % (W // 2, H - 40))   # any tap starts the next block
 # NB: while the recap of block N shows, the state already says block=N+1
 # (g_block_no counts COMPLETED blocks), so wait for the q1 position too
-st = wait_state("block=2 pos=1/15", "block 2 started")
+st = wait_state("block=2 pos=1/%d" % WB, "block 2 started")
 check(st.get("phase") == "draw",
       "block 2 starts at q1 (phase=%s pos=%s)" % (st.get("phase"), st.get("pos")))
 check(st.get("char") == exp_b2[0], "block2 q1 = %s" % exp_b2[0])
@@ -370,7 +373,7 @@ print("  (mistake injected at q%d on %s)" % (failpos + 1, failchar))
 # pass 1 of block 2 runs clean up to failpos, where the reversed stroke
 # demotes that character; it is then learned and the WHOLE pass restarts
 def pass_expect(i, st):
-    check(st.get("char") == exp_b2[i] and st.get("pos") == "%d/15" % (i + 1),
+    check(st.get("char") == exp_b2[i] and st.get("pos") == "%d/%d" % (i + 1, WB),
           "block2 q%d = %s" % (i + 1, exp_b2[i]))
 
 
@@ -389,13 +392,13 @@ for pos in range(failpos + 1):
               "demoted char restarts from stroke 1 with the skeleton")
         draw_char_done(st["char"])   # learn mode, exact strokes
 st = wait_state("restarts=1", "learned: the whole pass restarts")
-check(st.get("pos") == "1/15" and st.get("block") == "2",
+check(st.get("pos") == "1/%d" % WB and st.get("block") == "2",
       "restart at question 1 after learning")
 check(got1 == exp_b2[:failpos + 1], "pass 1 followed the frozen order")
 
-# pass 2: all fifteen again, this time clean
+# pass 2: all six again, this time clean
 got_b2 = []
-for pos in range(15):
+for pos in range(WB):
     st = wait_state("phase=draw", "block2 pass2 q%d" % (pos + 1))
     pass_expect(pos, st)
     got_b2.append(st["char"])
@@ -413,8 +416,8 @@ for l in open(os.path.join(RUN, "wstatus.txt"), encoding="utf-8"):
         continue
     p = l.rstrip("\n").split("|")
     rows[p[0]] = (int(p[2]), int(p[3]))
-check(len(rows) == 15 + new_b2,
-      "wstatus holds 15 + %d fresh rows = %d" % (new_b2, len(rows)))
+check(len(rows) == WB + new_b2,
+      "wstatus holds %d + %d fresh rows = %d" % (WB, new_b2, len(rows)))
 check(rows.get(failchar) == (1, 1),
       "the failed char is weak: ok=1 fail=1 (%s)" % (rows.get(failchar),))
 again2 = set(exp_b1) & set(exp_b2) - {failchar}
@@ -436,11 +439,12 @@ while proc.poll() is None and time.time() - t0 < 5:
 check(proc.returncode == 0, "CM_WBLOCK_MAX exits cleanly after the recap")
 applog.flush()
 log = open(os.path.join(RUN, "app.log"), encoding="utf-8").read()
-check("wblock no=1 chars=15 new=15" in log, "stderr hook: block1 = 15 fresh")
+check("wblock no=1 chars=%d new=%d" % (WB, WB) in log,
+      "stderr hook: block1 = %d fresh" % WB)
 check("wbdone no=1 pass=1 weak=0" in log, "stderr hook: clean block1")
 check("wbdone no=2 pass=2 weak=1" in log, "stderr hook: block2 restarted once")
-check(sum(1 for l in log.splitlines() if l.startswith("WRECAP|")) == 30,
-      "two recaps printed 2x15 verdict lines")
+check(sum(1 for l in log.splitlines() if l.startswith("WRECAP|")) == 2 * WB,
+      "two recaps printed 2x%d verdict lines" % WB)
 check(any(l.startswith("WRECAP|%s|" % failchar) and "|again|" in l
           for l in log.splitlines()), "the failed char reads 'again' in the recap")
 

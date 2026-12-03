@@ -13,9 +13,9 @@ paths, adb and the phone serials are listed there and are NOT repeated here.
 - Standalone SDL2 app for learning to WRITE characters: the app shows the
   stroke skeleton (LEARN) or nothing (QUIZ), the user draws each stroke with a
   finger, each stroke is graded against Make Me a Hanzi median data.
-  The default flow is the **block of 15 characters** (§3), the sibling of the
-  quiz app's block mode; the older free-practice flow lives on behind
-  `CM_WRITE_FREE=1`.
+  The default flow is the **block of 6 characters** (§3), the sibling of the
+  quiz app's block-of-15 at a smaller size; the older free-practice flow
+  lives on behind `CM_WRITE_FREE=1`.
 - Single C++ file: `write_sdl.cpp` (~2150 lines). It deliberately carries its
   OWN copy of the render/font-atlas/frame-dump blocks from `input_sdl2.cpp`
   and shares NO code with the quiz engine — changes to one app never break
@@ -39,22 +39,34 @@ paths, adb and the phone serials are listed there and are NOT repeated here.
   (medians), `dictionary.txt` (IDS + strokeMatches → per-stroke component map)
   and this repo's `data/general-standard?page=N` HTML for pinyin.
   Sources of truth stay outside the repo; the generated files are committed.
-- Word base: same `union_q.txt` as the quiz app (`chinese|english` lines);
+- Word base: same `union_q.txt` as the quiz app
+  (`chinese|english|pinyin(optional)` lines; `load_words` truncates the
+  english field at the 2nd `|` so the pinyin run never reaches the prompt);
   words with all characters present in write_data.txt form the pool.
 
 ## 3. Modes and screen flow
 
-### BLOCK MODE (the default — the quiz app's block-of-15, for drawing)
+### BLOCK MODE (the default — the quiz app's block idea, for drawing, size 6)
 
-- A block is **15 characters, chosen and frozen at block start**
-  (`build_block`): ~30% new (`10*(nnew+1) <= 3*slots`), new characters
+- A block is **`WBLOCK_SIZE` = 6 characters, chosen and frozen at block
+  start** (`build_block`): ~30% new (`10*(nnew+1) <= 3*slots`), new characters
   sorted by fewest strokes first, seen characters by worst record
   (`g_fail*3 - g_ok`, the same score `worst_char_of` uses); each word
   contributes its worst-recorded character, characters dedupe across the
-  block, and a pool smaller than 15 just drills what exists.
+  block, and a pool smaller than the block just drills what exists.
+  NB `WBLOCK_SIZE` and `WB` in `tools/wblockdriver.py` must change together.
+- **The prompt never shows the character** while the user writes (free mode
+  does, block mode must not — it would be copying). What is shown above the
+  box: the **pinyin** (head line) and **one short english gloss** below it.
+  The gloss is `hint_word_for(ch)`: the word containing the char whose
+  english field is SHORTEST (e.g. 一 → `yī / same`). That word is stored in
+  `BlockItem.word` for DISPLAY ONLY — selection still uses the original
+  words, and the state line's `word=` field follows the displayed hint.
+  (After success, the OK overlay and the end-of-block recap DO show the
+  character — that is feedback, not a prompt.)
 - **Splits are off** (`g_qsplit=false` always): the whole character is
   drawn in one 米字格. There are no buttons; the top row shows
-  `block N  pos/15  QUIZ|LEARN`.
+  `block N  pos/6  QUIZ|LEARN`.
 - Every question starts **QUIZ** (blank box). Draw all strokes right →
   counted, move to the next character. **One wrong stroke** tallies a
   miss for that character and demotes it to **LEARN** (skeleton shown,
@@ -62,7 +74,7 @@ paths, adb and the phone serials are listed there and are NOT repeated here.
   the learned character is finally drawn right, the **whole pass restarts
   at question 1** (all characters back in QUIZ; `g_learn` is exactly that
   demotion flag).
-- The block ends on one clean pass of all 15 → `finish_block`: per
+- The block ends on one clean pass of all 6 → `finish_block`: per
   character `ok += ncorrect` if `ncorrect > nwrong` (else no ok credit —
   "weak"), `fail += nwrong`, then **ONE `write_status()`** — wstatus.txt
   is touched ONLY here, so an interrupted block leaves no trace. Then
@@ -112,7 +124,7 @@ All tolerances are percent of the character box width, per the design notes.
 - State line (single line, space-separated fields):
   `WAIT seq=N phase=draw|pick|done|recap stroke=i/n comp=c/k frame=F box=x,y,s
   mode=learn|quiz split=on|off ok=T fail=F word= char= pinyin=
-  [pick=i/k cands=女@x,y,s;...] [block=N pos=P/15 restarts=R]` —
+  [pick=i/k cands=女@x,y,s;...] [block=N pos=P/6 restarts=R]` —
   `comp=0/0` means whole-char mode; in block mode `split=off` always and
   the bracketed block fields appear (`N` = `g_block_no+1`, so the recap of
   block N already reads `block=N+1`); `box` is
@@ -129,11 +141,12 @@ All tolerances are percent of the character box width, per the design notes.
   wstatus rows. Runs against any seed: `--seed 42|7|2024` all pass.
   It pkills stale instances first and always reaps its child (a leftover
   instance races on the same state/keys paths).
-- Block-mode driver: `python3 tools/wblockdriver.py` — 60 checks: mirrors
-  `build_block` in python and asserts the frozen 15-char order end-to-end
-  (empty wstatus → the 15 simplest fresh chars; block 2 = shared worst-record
+- Block-mode driver: `python3 tools/wblockdriver.py` — 42 checks: mirrors
+  `build_block` in python (`WB = 6`, keep in sync with `WBLOCK_SIZE`) and
+  asserts the frozen 6-char order end-to-end
+  (empty wstatus → the 6 simplest fresh chars; block 2 = shared worst-record
   chars + fresh ones), exact-stroke clean pass → recap, reversed stroke →
-  `mode=learn` + stroke restart → learned → `pos=1/15 restarts=1`, wstatus
+  `mode=learn` + stroke restart → learned → `pos=1/6 restarts=1`, wstatus
   written only at block end (weak char ends `ok=1 fail=1`), the `wblock`/
   `wbdone`/`WRECAP` stderr hooks, `CM_WBLOCK_MAX` exit after the recap, and
   a second run where `@QUIT` mid-block leaves wstatus.txt byte-identical.
