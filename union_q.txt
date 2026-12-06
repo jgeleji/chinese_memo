@@ -1863,3 +1863,7 @@ _和_一样_|_and_are the same as_
 鼠|mouse
 鼻子|nose
 龙|dragon
+脸红|blush, (face) turn red|liǎn hóng
+猴子|monkey|hóuzi
+屁股|butt, bottom|pìgu
+脸红得像猴子屁股|(teasing) one's face is as red as a monkey's behind|liǎn hóng de xiàng hóuzi pìgu
