@@ -1252,13 +1252,14 @@ static void enter_next_scope_or_done(void)
 			++g_block_pos;
 		}
 		g_phase = PH_DONE;
-		g_done_until = SDL_GetTicks() + 900;
+		g_done_until = SDL_GetTicks() + 500;   // ~500ms: compare with the
+		                                       // correct-character overlay
 		return;
 	}
 	g_ok[g_qchar]++;
 	write_status();
 	g_phase = PH_DONE;
-	g_done_until = SDL_GetTicks() + 1200;
+	g_done_until = SDL_GetTicks() + 500;
 }
 
 static void stroke_begin(int x, int y)
@@ -1900,6 +1901,40 @@ static void draw_scene(void)
 			draw_box_grid(g_sub_boxes[i], i == (size_t)g_comp_idx ? COL_ACCENT : COL_GRID2, COL_GRID);
 
 		int ink_w = std::max(3, box_for_scope().s / 24);
+		// PH_DONE comparison overlay: the CORRECT character from the
+		// reference stroke data, drawn UNDER the user's ink in the success
+		// green for ~500ms, so the produced shape can be compared against
+		// it (a font glyph would not line up with freehand strokes)
+		if(g_phase == PH_DONE)
+		{
+			if(!g_qsplit)
+			{
+				for(size_t i = 0; i < g_qcd->strokes.size(); ++i)
+				{
+					const StrokeRef& sr = g_qcd->strokes[i];
+					std::vector<SDL_Point> rp;
+					for(size_t j = 0; j < sr.pts.size(); ++j) rp.push_back(g_mapper.map(sr.pts[j]));
+					draw_poly(rp, COL_OK, ink_w);
+				}
+			}
+			else
+			{
+				// split mode: g_mapper points at the last component only,
+				// so map every component into its own sub-box
+				for(size_t c = 0; c < g_comps.size() && c < g_sub_boxes.size(); ++c)
+				{
+					std::vector<size_t> sc = scope_for((int)c);
+					Mapper m = make_mapper(*g_qcd, sc, g_sub_boxes[c]);
+					for(size_t i = 0; i < sc.size(); ++i)
+					{
+						const StrokeRef& sr = g_qcd->strokes[sc[i]];
+						std::vector<SDL_Point> rp;
+						for(size_t j = 0; j < sr.pts.size(); ++j) rp.push_back(m.map(sr.pts[j]));
+						draw_poly(rp, COL_OK, ink_w);
+					}
+				}
+			}
+		}
 		for(size_t i = 0; i < g_done_px.size(); ++i) draw_poly(g_done_px[i], COL_INK, ink_w);
 		if(g_learn && g_phase == PH_DRAW)
 		{
@@ -1919,8 +1954,8 @@ static void draw_scene(void)
 
 	if(g_phase == PH_DONE)
 	{
-		draw_text_centered(g_qchar, COL_OK, g_box.x + g_box.s / 2, g_box.y + g_box.s / 2,
-			(int)(g_box.s * 0.8));
+		// the correct character itself is the stroke overlay drawn under
+		// the ink above; only the small OK mark stays here
 		draw_text_centered("OK", COL_OK, g_box.x + g_box.s / 2, g_box.y + g_box.s * 0.9,
 			std::max(26, std::min(56, g_w / 24)));
 	}

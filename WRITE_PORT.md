@@ -64,6 +64,13 @@ paths, adb and the phone serials are listed there and are NOT repeated here.
   words, and the state line's `word=` field follows the displayed hint.
   (After success, the OK overlay and the end-of-block recap DO show the
   character — that is feedback, not a prompt.)
+- **Success overlay (~500ms)**: on the last correct stroke the PH_DONE
+  phase draws the CORRECT character as the reference stroke data mapped
+  through the same Mapper as grading (whole char, or per component in
+  split mode), in the success green UNDER the user's ink, plus a small OK
+  mark; then the next question starts. The stroke-based overlay (not a
+  font glyph) lines up with the box so the produced shape can be compared
+  against the correct one; a perfect stroke hides it completely.
 - **Splits are off** (`g_qsplit=false` always): the whole character is
   drawn in one 米字格. There are no buttons; the top row shows
   `block N  pos/6  QUIZ|LEARN`.
