@@ -1,0 +1,33 @@
+plugins {
+    id 'com.android.application'
+}
+
+// a plain native app (no SDL/NDK): a quick-capture list for words met in
+// the wild, one dated words_<date>.txt file per day in files/words/
+android {
+    namespace 'com.geleji.chinesecatch'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'com.geleji.chinesecatch'
+        minSdk 21
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+
+    lint {
+        abortOnError false
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+}
