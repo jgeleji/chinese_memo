@@ -61,10 +61,20 @@ public class MainActivity extends Activity
 	private File wordsDir;
 	private ListView list;
 
+	// in-progress editor: kept so that a configuration change or a process
+	// restart while typing does not swallow the word (bug report 2026-12-07:
+	// rotating the phone lost what was typed). The manifest already declares
+	// configChanges so a plain rotation never recreates the activity; this
+	// is the safety net for the cases where it still does.
+	private Entry pendingEdit;
+	private boolean pendingNew;
+	private EditText fHu, fPy, fZh, fEn, fDesc;
+
 	@Override
 	protected void onCreate(Bundle savedInstanceState)
 	{
 		super.onCreate(savedInstanceState);
+		android.util.Log.i("WordCatch", "onCreate rc=" + (savedInstanceState != null));
 		wordsDir = new File(getFilesDir(), "words");
 		if(!wordsDir.exists() && !wordsDir.mkdirs())
 			toast("cannot create " + wordsDir);
@@ -118,6 +128,36 @@ public class MainActivity extends Activity
 			LinearLayout.LayoutParams.WRAP_CONTENT));
 
 		setContentView(root);
+
+		// safety net: an activity that was recreated while the editor was
+		// open reopens it with the text that was in flight
+		if(savedInstanceState != null && savedInstanceState.containsKey("ed_hu"))
+		{
+			Entry e = new Entry();
+			e.date = savedInstanceState.getString("ed_date");
+			e.hu = savedInstanceState.getString("ed_hu");
+			e.py = savedInstanceState.getString("ed_py");
+			e.zh = savedInstanceState.getString("ed_zh");
+			e.en = savedInstanceState.getString("ed_en");
+			e.desc = savedInstanceState.getString("ed_desc");
+			editEntry(e, savedInstanceState.getBoolean("ed_new"));
+		}
+	}
+
+	@Override
+	protected void onSaveInstanceState(Bundle out)
+	{
+		super.onSaveInstanceState(out);
+		if(pendingEdit != null && fHu != null)
+		{
+			out.putString("ed_date", pendingEdit.date);
+			out.putString("ed_hu", fHu.getText().toString());
+			out.putString("ed_py", fPy.getText().toString());
+			out.putString("ed_zh", fZh.getText().toString());
+			out.putString("ed_en", fEn.getText().toString());
+			out.putString("ed_desc", fDesc.getText().toString());
+			out.putBoolean("ed_new", pendingNew);
+		}
 	}
 
 	/** one-line list preview: hungarian [pinyin] chinese english / note */
@@ -148,6 +188,8 @@ public class MainActivity extends Activity
 		final EditText en = field(box, "english", e.en);
 		final EditText desc = field(box, "description - the situation, the person, anything else", e.desc);
 		desc.setMinLines(3);
+		fHu = hu; fPy = py; fZh = zh; fEn = en; fDesc = desc;
+		pendingEdit = e; pendingNew = isNew;
 
 		ScrollView scroll = new ScrollView(this);
 		scroll.addView(box, new ViewGroup.LayoutParams(
@@ -160,11 +202,12 @@ public class MainActivity extends Activity
 		if(!isNew)
 			b.setNegativeButton("delete", (d, w) ->
 			{
+				pendingEdit = null;
 				entries.remove(e);
 				saveAll();
 				refresh();
 			});
-		b.setNeutralButton("cancel", null)
+		b.setNeutralButton("cancel", (d, w) -> pendingEdit = null)
 		 .setPositiveButton("save", (d, w) ->
 			{
 				e.hu = clean(hu.getText().toString());
@@ -177,6 +220,7 @@ public class MainActivity extends Activity
 					e.date = today();
 					entries.add(0, e);
 				}
+				pendingEdit = null;
 				saveAll();
 				refresh();
 			});
