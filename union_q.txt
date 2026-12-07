@@ -1867,3 +1867,7 @@ _和_一样_|_and_are the same as_
 猴子|monkey|hóuzi
 屁股|butt, bottom|pìgu
 脸红得像猴子屁股|(teasing) one's face is as red as a monkey's behind|liǎn hóng de xiàng hóuzi pìgu
+更多设置|more settings|gèng duō shè zhì
+威化饼|wafer biscuit|wēi huà bǐng
+珍珠奶茶|bubble tea, pearl milk tea|zhēn zhū nǎi cha
+鹅肉|goose meat|é ròu

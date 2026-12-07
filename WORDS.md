@@ -38,7 +38,8 @@ computer and added to the study sets.
 ## evening workflow (computer side)
 
 1. `./words_pull.sh` — copies every `words_*.txt` from the phone into
-   `words/` in the repo (repo copy is a snapshot; the phone stays master).
+   `words/` in the repo. The phone is the **live inbox**; the repo copy
+   becomes the **journal** once the entries are resolved (see step 4).
 2. Walk the entries with the agent: the hungarian description + the
    pinyin you heard are the clues for the detective work — candidate
    characters, tones, the actual word. Nothing is "resolved" until both
@@ -46,10 +47,14 @@ computer and added to the study sets.
 3. Resolved words are appended to `union_q.txt` (`chinese|english|pinyin`),
    the shared word base of the quiz and the writing app — that is "the
    actual working set". The agent edits union_q.txt; the app does not.
-4. Optionally the chinese field of the entry is filled in later on the
-   phone (edit the entry), so the journal shows what the word turned out
-   to be. Entries are never deleted by the resolution — they are the
-   journal of meetings.
+4. Resolved entries are then **removed from the phone list** (decision
+   2026-12-07): force-stop the app first so its save cannot clobber the
+   change, then delete the finished day's file(s) from the phone:
+   `adb shell am force-stop com.geleji.chinesecatch` +
+   `adb shell "run-as com.geleji.chinesecatch sh -c 'rm -f files/words/words_<date>.txt'"`
+   (quote the whole remote command so the inner quotes survive adb).
+   The repo `words/` directory keeps the pulled copies — that is the
+   journal of meetings; the phone list is only the pending inbox.
 
 ## test / debug notes
 
