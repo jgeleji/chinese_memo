@@ -545,6 +545,19 @@ Gotchas that waste hours:
   drives the grid barrage (`0\n-\n0\n`) end to end and the answer still lands
   `success`. `CANCEL_TYPES=chinese` (raw keys) and `chinese_tap` (`@TAP` on the
   bar cell) in driver3.py still re-answer ACCEPTED, wrong=0.
+- Grading ignores case, spaces and ASCII punctuation: `datapoint::ask()`
+  compares `nopunct(nospace(tolower(gave)))` against the same normalization
+  of the expected side, so an answer differing only in ASCII punctuation
+  (`.`, `,`, `?`, `!` ...) counts as right (2026-12-11 request). The
+  `nopunct` helper guards with `c < 0x80`, so multi-byte characters
+  (Chinese, pinyin tone marks) are never touched; fullwidth CJK punctuation
+  (，。？！) is NOT stripped - ASCII only, matching the user's examples
+  (extending it would be a one-line change if ever asked for). Strictly
+  more lenient than before: anything accepted earlier is still accepted.
+  Verified end-to-end with `tools/punctdriver.py` (real CM_AUTOKEYS_FILE
+  keystrokes through the real input state machine into the real grading):
+  `hao3.` accepted as `hǎo` (pinyin form), `good!` accepted as `good`
+  (english form), and the negative control `wrong.` still rejected.
 - Verdict screens: key line pinned at `text_top + avail_h*0.42`, fixed size
   `min(base_px*2, max_big)`; same spot for correct and wrong.
 - After each batch: PC scripted checks → gradle build → `adb install -r` →

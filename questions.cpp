@@ -26,6 +26,18 @@ std::string nospace(std::string data)
 	return data;
 }
 
+// answers differing only in punctuation are accepted: ASCII punctuation
+// (".", ",", "?", "!", ...) is stripped from BOTH the typed and the
+// expected side before grading. Multi-byte characters (Chinese, pinyin
+// tone marks) are >= 0x80 and are never touched.
+static std::string nopunct(std::string data)
+{
+	data.erase(std::remove_if(data.begin(), data.end(),
+		[](unsigned char c){ return c < 0x80 && std::ispunct(c) != 0; }),
+		data.end());
+	return data;
+}
+
 chinese::questions::questions(std::string statusfilename) : statusfilename(statusfilename)
 {
 }
@@ -291,8 +303,11 @@ bool chinese::questions::datapoint::ask(
 			gave = input.do_input_pinyin(question_to_ask.str());
 			break;
 	}
-	std::string gave_c = nospace(tolower(gave));
-	std::string asked_c = nospace(tolower(get(asked)));
+	// case, spaces and punctuation are ignored when grading: an answer
+	// that differs only in ASCII punctuation (".", ",", "?", "!" ...)
+	// still counts as right
+	std::string gave_c = nopunct(nospace(tolower(gave)));
+	std::string asked_c = nopunct(nospace(tolower(get(asked))));
 	if(asked == chinese::questions::DATATYPE_PINYIN)
 	{
 		// The typed side is never canonized, so a typed digit stays a digit:
