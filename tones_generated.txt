@@ -1,0 +1,1647 @@
+一下儿|yi xia er|245|HIGH|lexicon
+一个人|yi ge ren|242|HIGH|composed
+一会儿|yi hui er|245|HIGH|lexicon
+一会儿|yi hui er|245|HIGH|lexicon
+一会儿|yi hui er|245|HIGH|lexicon
+一只猫|yi zhi mao|411|HIGH|lexicon
+一周两次|yi zhou liang ci|4134|HIGH|composed
+一定|yi ding|24|HIGH|composed
+一家人|yi jia ren|412|HIGH|composed
+一年四季|yi nian si ji|4244|HIGH|composed
+一张纸|yi zhang zhi|413|HIGH|composed
+一样|yi yang|24|HIGH|composed
+一点也不|yi dian ye bu|4334|HIGH|composed
+一点儿|yi dian er|435|HIGH|lexicon
+一盒茶叶|yi he cha ye|4224|HIGH|composed
+一般|yi ban|41|HIGH|composed
+一般|yi ban|41|HIGH|composed
+一起|yi qi|43|HIGH|composed
+一起住|yi qi zhu|434|HIGH|composed
+一起玩儿|yi qi wan er|4325|HIGH|lexicon
+一路平安|yi lu ping an|2421|HIGH|composed
+一边|yi bian|41|HIGH|composed
+一遍|yi bian|24|HIGH|composed
+一首歌|yi shou ge|431|HIGH|composed
+一首诗|yi shou shi|431|HIGH|composed
+万|wan|4|HIGH|composed
+丈夫|zhang fu|41|HIGH|composed
+三体|san ti|13|HIGH|composed
+三分之一|san fen zhi yi|1111|HIGH|composed
+三餐|san can|11|HIGH|composed
+上一次|shang yi ci|424|HIGH|composed
+上个周末|shang ge zhou mo|4414|HIGH|composed
+上了一个小时|shang le yi ge xiao shi|452432|HIGH|composed
+上次|shang ci|44|HIGH|composed
+上海|shang hai|43|HIGH|composed
+上海中心大厦|shang hai zhong xin da sha|431144|HIGH|composed
+上班|shang ban|41|HIGH|composed
+上网|shang wang|43|HIGH|composed
+上网|shang wang|43|HIGH|composed
+上网|shang wang|43|HIGH|composed
+上课|shang ke|44|HIGH|composed
+上身|shang shen|41|HIGH|composed
+上面|shang mian|44|HIGH|composed
+下次|xia ci|44|HIGH|composed
+下班|xia ban|41|HIGH|composed
+下班了|xia ban le|415|HIGH|composed
+下班啦|xia ban la|415|HIGH|composed
+下身|xia shen|41|HIGH|composed
+下车|xia che|41|HIGH|composed
+下雨|xia yu|43|HIGH|composed
+下雨|xia yu|43|HIGH|composed
+下雪|xia xue|43|HIGH|composed
+下雪了|xia xue le|435|HIGH|composed
+下雪啦|xia xue la|435|HIGH|composed
+下面|xia mian|44|HIGH|composed
+不|bu|4|HIGH|composed
+不会的|bu hui de|245|HIGH|composed
+不但|bu dan|24|HIGH|composed
+不多也不少|bu duo ye bu shao|41343|HIGH|composed
+不大不小|bu da bu xiao|2423|HIGH|explicit
+不好|bu hao|43|HIGH|composed
+不客气|bu ke qi|244|HIGH|composed
+不开门|bu kai men|412|HIGH|composed
+不怕|bu pa|24|HIGH|composed
+不怕冷吗|bu pa leng ma|2435|HIGH|composed
+不怕晒|bu pa shai|244|HIGH|composed
+不要|bu yao|24|HIGH|composed
+不要紧|bu yao jin|243|HIGH|composed
+不贵也不便宜|bu gui ye bu pian yi|243425|HIGH|lexicon
+不适合穿短裤|bu shi he chuan duan ku|242134|HIGH|composed
+不高|bu gao|41|HIGH|composed
+与|yu|3|HIGH|composed
+世界闻名|shi jie wen ming|4422|HIGH|composed
+东莞|dong guan|13|HIGH|composed
+东西|dong xi|15|HIGH|lexicon
+东西|dong xi|15|HIGH|lexicon
+两年前|liang nian qian|322|HIGH|composed
+个|ge|4|HIGH|composed
+个子|ge zi|45|HIGH|composed
+中午|zhong wu|13|HIGH|composed
+中号|zhong hao|14|HIGH|composed
+中国|zhong guo|12|HIGH|composed
+中国城|zhong guo cheng|122|HIGH|composed
+中国通|zhong guo tong|121|HIGH|composed
+中文|zhong wen|12|HIGH|composed
+中文课|zhong wen ke|124|HIGH|composed
+中药|zhong yao|14|HIGH|composed
+中间|zhong jian|11|HIGH|composed
+丰富|feng fu|14|HIGH|composed
+串|chuan|4|HIGH|composed
+临时|lin shi|22|HIGH|composed
+临时工|lin shi gong|221|HIGH|composed
+临时工作|lin shi gong zuo|2214|HIGH|composed
+为|wei|4|HIGH|composed
+为了|wei le|45|HIGH|composed
+之后|zhi hou|14|HIGH|composed
+乒乓球|ping pang qiu|112|HIGH|composed
+九点|jiu dian|33|HIGH|composed
+也不用|ye bu yong|324|HIGH|composed
+也有水果|ye you shui guo|3333|HIGH|composed
+书写|shu xie|13|HIGH|composed
+书房|shu fang|12|HIGH|composed
+书签|shu qian|11|HIGH|composed
+买|mai|3|HIGH|composed
+买一送一|mai yi song yi|3241|HIGH|composed
+买单|mai dan|31|HIGH|composed
+买卖|mai mai|34|HIGH|composed
+乱|luan|4|HIGH|explicit
+了|le|5|HIGH|composed
+五分之一|wu fen zhi yi|3111|HIGH|composed
+五分之一|wu fen zhi yi|3111|HIGH|composed
+五分之二|wu fen zhi er|3114|HIGH|composed
+五谷|wu gu|33|HIGH|composed
+些|xie|1|HIGH|composed
+交响乐|jiao xiang yue|134|HIGH|lexicon
+交响曲|jiao xiang qu|133|HIGH|lexicon
+交朋友|jiao peng you|125|HIGH|lexicon
+交通|jiao tong|11|HIGH|composed
+交通堵塞|jiao tong du sai|1131|HIGH|composed
+人山人海|ren shan ren hai|2123|HIGH|composed
+亿|yi|4|HIGH|composed
+今天|jin tian|11|HIGH|composed
+介绍|jie shao|44|HIGH|composed
+从|cong|2|HIGH|composed
+他们|ta men|15|HIGH|composed
+他会说|ta hui shuo|141|HIGH|composed
+他的|ta de|15|HIGH|composed
+他长得很高|ta zhang de hen gao|13531|HIGH|lexicon
+付|fu|4|HIGH|composed
+以前|yi qian|32|HIGH|composed
+以前|yi qian|32|HIGH|composed
+以后|yi hou|34|HIGH|composed
+件|jian|4|HIGH|composed
+件|jian|4|HIGH|explicit
+件|jian|4|HIGH|composed
+份|fen|4|HIGH|composed
+休假|xiu jia|13|HIGH|composed
+休婚假|xiu hun jia|113|HIGH|composed
+休息|xiu xi|15|HIGH|lexicon
+休息|xiu xi|15|HIGH|lexicon
+休息一下儿|xiu xi yi xia er|15245|HIGH|lexicon
+会|hui|4|HIGH|composed
+会|hui|4|HIGH|composed
+会面|hui mian|44|HIGH|composed
+伯尔尼|bo er ni|232|HIGH|composed
+但是|dan shi|44|HIGH|composed
+低|di|1|HIGH|composed
+住|zhu|4|HIGH|composed
+住在一起|zhu zai yi qi|4443|HIGH|composed
+体检|ti jian|33|HIGH|composed
+体育馆|ti yu guan|343|HIGH|composed
+作业|zuo ye|44|HIGH|composed
+作为|zuo wei|42|HIGH|lexicon
+你|ni|3|HIGH|composed
+你们的作业|ni men de zuo ye|35544|HIGH|composed
+你困了吗|ni kun le ma|3455|HIGH|composed
+你真可爱|ni zhen ke ai|3134|HIGH|composed
+你知道|ni zhi dao|315|HIGH|lexicon
+你穿多大号|ni chuan duo da hao|31144|HIGH|composed
+侄女|zhi nü|23|HIGH|composed
+侄子|zhi zi|25|HIGH|composed
+便宜|pian yi|25|HIGH|lexicon
+便宜|pian yi|25|HIGH|lexicon
+便宜一点儿|pian yi yi dian er|25435|HIGH|lexicon
+便宜货|pian yi huo|254|HIGH|lexicon
+信|xin|4|HIGH|composed
+信用卡|xin yong ka|443|HIGH|composed
+修理汽车|xiu li qi che|1341|HIGH|composed
+修车|xiu che|11|HIGH|composed
+倒时差|dao shi cha|421|HIGH|lexicon
+假期|jia qi|31|HIGH|composed
+假的|jia de|35|HIGH|composed
+做|zuo|4|HIGH|composed
+做了一个梦|zuo le yi ge meng|45244|HIGH|explicit
+做体检|zuo ti jian|433|HIGH|composed
+做好|zuo hao|43|HIGH|composed
+做完|zuo wan|42|HIGH|composed
+做客|zuo ke|44|HIGH|composed
+做水上运动|zuo shui shang yun dong|43444|HIGH|composed
+停车|ting che|21|HIGH|composed
+停车位|ting che wei|214|HIGH|composed
+健身房|jian shen fang|412|HIGH|composed
+储蓄卡|chu xu ka|343|HIGH|composed
+像|xiang|4|HIGH|composed
+儿子|er zi|25|HIGH|composed
+元|yuan|2|HIGH|explicit
+兄弟姐妹|xiong di jie mei|1434|HIGH|composed
+先|xian|1|HIGH|composed
+先生|xian sheng|11|HIGH|composed
+光临|guang lin|12|HIGH|composed
+免费|mian fei|34|HIGH|composed
+免费试吃|mian fei shi chi|3441|HIGH|composed
+兔|tu|4|HIGH|composed
+全中国|quan zhong guo|212|HIGH|composed
+全家|quan jia|21|HIGH|composed
+全家福|quan jia fu|212|HIGH|composed
+全身|quan shen|21|HIGH|composed
+八个小时|ba ge xiao shi|1432|HIGH|composed
+公交车|gong jiao che|111|HIGH|composed
+公交车|gong jiao che|111|HIGH|composed
+公共汽车|gong gong qi che|1441|HIGH|composed
+公斤|gong jin|11|HIGH|composed
+共同的兴趣|gong tong de xing qu|42544|HIGH|composed
+关门|guan men|12|HIGH|composed
+兴趣|xing qu|44|HIGH|composed
+其实|qi shi|22|HIGH|composed
+养孩子|yang hai zi|325|HIGH|composed
+养花|yang hua|31|HIGH|composed
+再|zai|4|HIGH|composed
+再|zai|4|HIGH|composed
+再有|zai you|43|HIGH|composed
+冒|mao|4|HIGH|explicit
+写|xie|3|HIGH|composed
+写作业|xie zuo ye|344|HIGH|composed
+冬天|dong tian|11|HIGH|composed
+冰|bing|1|HIGH|composed
+冰岛|bing dao|13|HIGH|composed
+冰水|bing shui|13|HIGH|composed
+冰箱|bing xiang|11|HIGH|composed
+冰箱贴|bing xiang tie|111|HIGH|composed
+冷|leng|3|HIGH|composed
+冷水果汤|leng shui guo tang|3331|HIGH|composed
+准备|zhun bei|34|HIGH|composed
+准备好|zhun bei hao|343|HIGH|composed
+凉快|liang kuai|24|HIGH|composed
+凉水|liang shui|23|HIGH|composed
+几|ji|3|HIGH|composed
+几位|ji wei|34|HIGH|composed
+几十个|ji shi ge|324|HIGH|composed
+几场|ji chang|33|HIGH|composed
+几岁|ji sui|34|HIGH|composed
+凯旋门|kai xuan men|322|HIGH|composed
+出去|chu qu|14|HIGH|composed
+出差|chu chai|11|HIGH|lexicon
+出差|chu chai|11|HIGH|lexicon
+出生|chu sheng|11|HIGH|composed
+出租车|chu zu che|111|HIGH|composed
+出问题|chu wen ti|142|HIGH|composed
+出问题了|chu wen ti le|1425|HIGH|composed
+分|fen|1|HIGH|explicit
+刘慈欣|liu ci xin|221|HIGH|composed
+刚才|gang cai|12|HIGH|composed
+创立|chuang li|44|HIGH|composed
+别|bie|2|HIGH|composed
+别|bie|2|HIGH|composed
+别人|bie ren|22|HIGH|composed
+别客气|bie ke qi|244|HIGH|composed
+别急|bie ji|22|HIGH|composed
+别担心|bie dan xin|211|HIGH|composed
+别生气|bie sheng qi|214|HIGH|composed
+别的|bie de|25|HIGH|composed
+别的|bie de|25|HIGH|composed
+别着急|bie zhao ji|222|HIGH|lexicon
+别迟到|bie chi dao|224|HIGH|composed
+刮风|gua feng|11|HIGH|composed
+到|dao|4|HIGH|composed
+到|dao|4|HIGH|composed
+到咱们家|dao zan men jia|4251|HIGH|composed
+到处|dao chu|44|HIGH|composed
+到时候|dao shi hou|424|HIGH|composed
+到时候见|dao shi hou jian|4244|HIGH|composed
+刷|shua|1|HIGH|explicit
+刷卡|shua ka|13|HIGH|composed
+前天|qian tian|21|HIGH|composed
+前面|qian mian|24|HIGH|composed
+前面|qian mian|24|HIGH|composed
+前面堵车了|qian mian du che le|24315|HIGH|composed
+前面的车堵了|qian mian de che du le|245135|HIGH|composed
+剧院|ju yuan|44|HIGH|composed
+办公室|ban gong shi|414|HIGH|composed
+办婚礼|ban hun li|413|HIGH|composed
+办法|ban fa|43|HIGH|composed
+功夫片|gong fu pian|114|HIGH|composed
+加|jia|1|HIGH|composed
+加油|jia you|12|HIGH|composed
+加油站|jia you zhan|124|HIGH|composed
+加班|jia ban|11|HIGH|composed
+动作片|dong zuo pian|444|HIGH|composed
+动物园|dong wu yuan|442|HIGH|composed
+动物园门票|dong wu yuan men piao|44224|HIGH|composed
+动画片|dong hua pian|444|HIGH|composed
+动画电影|dong hua dian ying|4443|HIGH|composed
+努力|nu li|34|HIGH|composed
+努力|nu li|34|HIGH|composed
+努力|nu li|34|HIGH|composed
+包|bao|1|HIGH|composed
+包子|bao zi|15|HIGH|composed
+匈牙利|xiong ya li|124|HIGH|composed
+北京|bei jing|31|HIGH|composed
+北京烤鸭|bei jing kao ya|3131|HIGH|composed
+北边|bei bian|31|HIGH|composed
+区|qu|1|HIGH|composed
+医生|yi sheng|41|HIGH|composed
+医生说|yi sheng shuo|411|HIGH|composed
+医院|yi yuan|24|HIGH|composed
+十万|shi wan|24|HIGH|composed
+十几个|shi ji ge|234|HIGH|composed
+十多个|shi duo ge|214|HIGH|composed
+十年前|shi nian qian|222|HIGH|composed
+千|qian|1|HIGH|composed
+千万|qian wan|14|HIGH|composed
+千米|qian mi|13|HIGH|composed
+升|sheng|1|HIGH|composed
+升职|sheng zhi|12|HIGH|composed
+午休|wu xiu|31|HIGH|composed
+午饭|wu fan|34|HIGH|composed
+华山|hua shan|21|HIGH|composed
+单|dan|1|HIGH|composed
+单人床|dan ren chuang|122|HIGH|composed
+卖|mai|4|HIGH|composed
+南欧|nan ou|21|HIGH|composed
+卧室|wo shi|44|HIGH|composed
+厕所|ce suo|43|HIGH|composed
+厕所|ce suo|43|HIGH|composed
+厕所堵了|ce suo du le|4335|HIGH|composed
+原价|yuan jia|24|HIGH|composed
+厨师|chu shi|21|HIGH|composed
+厨房|chu fang|22|HIGH|composed
+去|qu|4|HIGH|composed
+去世的亲人|qu shi de qin ren|44512|HIGH|composed
+去中国旅游|qu zhong guo lü you|41232|HIGH|composed
+去年|qu nian|42|HIGH|composed
+去旅游|qu lü you|432|HIGH|composed
+去过|qu guo|44|HIGH|composed
+参加|can jia|11|HIGH|composed
+参观|can guan|11|HIGH|composed
+双|shuang|1|HIGH|composed
+双人床|shuang ren chuang|122|HIGH|composed
+双层|shuang ceng|12|HIGH|composed
+发明|fa ming|12|HIGH|composed
+发消息|fa xiao xi|115|HIGH|lexicon
+发烧|fa shao|11|HIGH|composed
+发现|fa xian|14|HIGH|composed
+发邮件|fa you jian|124|HIGH|composed
+变|bian|4|HIGH|composed
+变来变去|bian lai bian qu|4244|HIGH|composed
+口|kou|3|HIGH|composed
+口渴|kou ke|33|HIGH|composed
+口红|kou hong|32|HIGH|composed
+口香糖|kou xiang tang|312|HIGH|composed
+只|zhi|1|HIGH|explicit
+只|zhi|3|HIGH|composed
+只|zhi|3|HIGH|explicit
+叫|jiao|4|HIGH|composed
+可乐|ke le|34|HIGH|composed
+可以|ke yi|33|HIGH|composed
+可以|ke yi|33|HIGH|composed
+可以啊|ke yi a|335|HIGH|composed
+可爱|ke ai|34|HIGH|composed
+可能|ke neng|32|HIGH|composed
+可靠|ke kao|34|HIGH|composed
+台|tai|2|HIGH|composed
+台湾|tai wan|21|HIGH|composed
+右边|you bian|41|HIGH|composed
+右边|you bian|41|HIGH|composed
+叶子|ye zi|45|HIGH|composed
+号|hao|4|HIGH|composed
+吃一点儿|chi yi dian er|1435|HIGH|lexicon
+吃完药|chi wan yao|124|HIGH|composed
+吃药|chi yao|14|HIGH|composed
+吃饭|chi fan|14|HIGH|composed
+吃饱了吗|chi bao le ma|1355|HIGH|composed
+合适|he shi|24|HIGH|composed
+同事|tong shi|24|HIGH|composed
+同事|tong shi|24|HIGH|composed
+同事聚会|tong shi ju hui|2444|HIGH|composed
+同学|tong xue|22|HIGH|composed
+同学会|tong xue hui|224|HIGH|composed
+同学聚会|tong xue ju hui|2244|HIGH|composed
+同意|tong yi|24|HIGH|composed
+名单|ming dan|21|HIGH|composed
+名片|ming pian|24|HIGH|composed
+后|hou|4|HIGH|composed
+后来|hou lai|42|HIGH|composed
+后面|hou mian|44|HIGH|composed
+吐司|tu si|31|HIGH|composed
+向右走|xiang you zou|443|HIGH|composed
+吗|ma|5|HIGH|composed
+吗|ma|5|HIGH|composed
+吧|ba|5|HIGH|composed
+听|ting|1|HIGH|composed
+听|ting|1|HIGH|composed
+听懂|ting dong|13|HIGH|composed
+听说|ting shuo|11|HIGH|composed
+听说|ting shuo|11|HIGH|composed
+听起来不错|ting qi lai bu cuo|13224|HIGH|composed
+吵|chao|3|HIGH|explicit
+告诉|gao su|44|HIGH|composed
+告诉|gao su|44|HIGH|composed
+告诉我|gao su wo|443|HIGH|composed
+周|zhou|1|HIGH|composed
+周一|zhou yi|11|HIGH|composed
+周日|zhou ri|14|HIGH|composed
+周星驰|zhou xing chi|112|HIGH|composed
+周末|zhou mo|14|HIGH|composed
+和|he|2|HIGH|composed
+和朋友一起|he peng you yi qi|22543|HIGH|lexicon
+和猫待在一起|he mao dai zai yi qi|211443|HIGH|lexicon
+咖啡|ka fei|11|HIGH|composed
+咱们|zan men|25|HIGH|composed
+咸|xian|2|HIGH|composed
+品牌|pin pai|32|HIGH|composed
+哈利波特|ha li bo te|1414|HIGH|composed
+哈密瓜|ha mi gua|141|HIGH|composed
+哪儿|na er|35|HIGH|lexicon
+哪里|na li|33|HIGH|composed
+哪里哪里|na li na li|3333|HIGH|composed
+唱|chang|4|HIGH|composed
+唱歌|chang ge|41|HIGH|composed
+商丘|shang qiu|11|HIGH|composed
+商店|shang dian|14|HIGH|composed
+啊|a|5|HIGH|composed
+啤酒|pi jiu|23|HIGH|composed
+喂|wei|2|HIGH|explicit
+喜剧片|xi ju pian|344|HIGH|composed
+喜欢|xi huan|35|HIGH|lexicon
+喝|he|1|HIGH|composed
+喝一下儿水|he yi xia er shui|12453|HIGH|lexicon
+喝水|he shui|13|HIGH|composed
+嗓子|sang zi|35|HIGH|composed
+嗯|en|4|HIGH|composed
+嘴唇|zui chun|32|HIGH|composed
+嘴巴|zui ba|31|HIGH|composed
+噩梦|e meng|44|HIGH|composed
+四天|si tian|41|HIGH|explicit
+回国|hui guo|22|HIGH|composed
+回复|hui fu|24|HIGH|composed
+回家|hui jia|21|HIGH|composed
+回家|hui jia|21|HIGH|composed
+回来|hui lai|22|HIGH|composed
+回答|hui da|22|HIGH|composed
+回锅肉|hui guo rou|214|HIGH|composed
+因为|yin wei|14|HIGH|composed
+国会大厦|guo hui da sha|2444|HIGH|composed
+国会大厦|guo hui da sha|2444|HIGH|composed
+国家|guo jia|21|HIGH|composed
+国家博物馆|guo jia bo wu guan|21243|HIGH|composed
+国王|guo wang|22|HIGH|composed
+图书馆|tu shu guan|213|HIGH|composed
+图书馆|tu shu guan|213|HIGH|composed
+圆珠笔|yuan zhu bi|213|HIGH|composed
+土豆|tu dou|34|HIGH|composed
+土豆泥|tu dou ni|342|HIGH|composed
+土豆牛肉汤|tu dou niu rou tang|34241|HIGH|composed
+圣经|sheng jing|41|HIGH|composed
+圣诞村|sheng dan cun|441|HIGH|composed
+圣诞节|sheng dan jie|442|HIGH|composed
+在|zai|4|HIGH|composed
+在家|zai jia|41|HIGH|composed
+在家工作|zai jia gong zuo|4114|HIGH|composed
+地主|di zhu|43|HIGH|lexicon
+地图|di tu|42|HIGH|lexicon
+地方|di fang|41|HIGH|lexicon
+地方|di fang|41|HIGH|lexicon
+地砖|di zhuan|41|HIGH|lexicon
+地铁|di tie|43|HIGH|lexicon
+地铁|di tie|43|HIGH|lexicon
+坏|huai|4|HIGH|composed
+坏|huai|4|HIGH|composed
+坏消息|huai xiao xi|415|HIGH|lexicon
+坐|zuo|4|HIGH|composed
+坐|zuo|4|HIGH|composed
+坐公共汽车|zuo gong gong qi che|41441|HIGH|composed
+坐地铁|zuo di tie|443|HIGH|lexicon
+坐船|zuo chuan|42|HIGH|composed
+块|kuai|4|HIGH|explicit
+块|kuai|4|HIGH|composed
+坚果|jian guo|13|HIGH|composed
+城堡|cheng bao|23|HIGH|composed
+城市|cheng shi|24|HIGH|composed
+培根|pei gen|21|HIGH|composed
+堆雪人|dui xue ren|132|HIGH|composed
+堵|du|3|HIGH|explicit
+堵车|du che|31|HIGH|composed
+塑胶|su jiao|41|HIGH|composed
+墓地|mu di|44|HIGH|lexicon
+墨镜|mo jing|44|HIGH|composed
+复习|fu xi|42|HIGH|composed
+复活节|fu huo jie|422|HIGH|composed
+夏令营|xia ling ying|442|HIGH|composed
+夏天|xia tian|41|HIGH|composed
+外公|wai gong|41|HIGH|composed
+外套|wai tao|44|HIGH|composed
+外语|wai yu|43|HIGH|composed
+外语系|wai yu xi|434|HIGH|composed
+外面|wai mian|44|HIGH|composed
+多|duo|1|HIGH|composed
+多云|duo yun|12|HIGH|composed
+多休息|duo xiu xi|115|HIGH|lexicon
+多出门|duo chu men|112|HIGH|composed
+多去外面|duo qu wai mian|1444|HIGH|composed
+多变|duo bian|14|HIGH|composed
+多喝水|duo he shui|113|HIGH|explicit
+多大|duo da|14|HIGH|composed
+多大年纪|duo da nian ji|1424|HIGH|composed
+多学习|duo xue xi|122|HIGH|composed
+多少|duo shao|13|HIGH|composed
+多瑙河|duo nao he|132|HIGH|composed
+多说汉语|duo shuo han yu|1143|HIGH|composed
+多长时间|duo chang shi jian|1221|HIGH|lexicon
+大|da|4|HIGH|composed
+大号|da hao|44|HIGH|composed
+大学生|da xue sheng|421|HIGH|composed
+大巴|da ba|41|HIGH|composed
+大枣|da zao|43|HIGH|composed
+大蒜|da suan|44|HIGH|composed
+大雨|da yu|43|HIGH|composed
+大雪|da xue|43|HIGH|composed
+大雾|da wu|44|HIGH|composed
+天冷了|tian leng le|135|HIGH|composed
+天气|tian qi|14|HIGH|composed
+天气|tian qi|14|HIGH|composed
+天阴了|tian yin le|115|HIGH|composed
+天黑了|tian hei le|115|HIGH|composed
+太|tai|4|HIGH|composed
+太贵了|tai gui le|445|HIGH|composed
+夫人|fu ren|12|HIGH|composed
+夫人|fu ren|12|HIGH|composed
+失望|shi wang|14|HIGH|composed
+头发|tou fa|24|HIGH|lexicon
+头疼|tou teng|22|HIGH|composed
+奇怪|qi guai|24|HIGH|composed
+奥地利|ao di li|444|HIGH|lexicon
+女|nü|3|HIGH|composed
+女士|nü shi|34|HIGH|composed
+女士|nü shi|34|HIGH|composed
+女孩|nü hai|32|HIGH|composed
+奶酪|nai lao|34|HIGH|composed
+奶酪和苹果|nai lao he ping guo|34223|HIGH|composed
+她的笑容很美|ta de xiao rong hen mei|154233|HIGH|composed
+好主意|hao zhu yi|334|HIGH|composed
+好久不见|hao jiu bu jian|3324|HIGH|composed
+好了|hao le|35|HIGH|composed
+好听|hao ting|31|HIGH|composed
+好呀|hao ya|35|HIGH|composed
+好奇|hao qi|42|HIGH|lexicon
+好好|hao hao|33|HIGH|composed
+好好休息|hao hao xiu xi|3315|HIGH|lexicon
+好极了|hao ji le|325|HIGH|composed
+好用|hao yong|34|HIGH|composed
+好看|hao kan|34|HIGH|composed
+好看|hao kan|34|HIGH|composed
+好臭|hao chou|34|HIGH|composed
+好闻|hao wen|32|HIGH|composed
+好饿啊|hao e a|345|HIGH|composed
+如果|ru guo|23|HIGH|composed
+妈妈|ma ma|15|HIGH|lexicon
+妹妹|mei mei|45|HIGH|lexicon
+妻子|qi zi|15|HIGH|composed
+婚礼|hun li|13|HIGH|composed
+孔子|kong zi|35|HIGH|composed
+季节|ji jie|42|HIGH|composed
+学习|xue xi|22|HIGH|composed
+学习|xue xi|22|HIGH|composed
+学校|xue xiao|24|HIGH|composed
+学生|xue sheng|21|HIGH|composed
+它|ta|1|HIGH|composed
+安徽|an hui|11|HIGH|composed
+安排|an pai|12|HIGH|composed
+安排|an pai|12|HIGH|composed
+完|wan|2|HIGH|composed
+完成|wan cheng|22|HIGH|composed
+宜家|yi jia|21|HIGH|composed
+宝贝|bao bei|34|HIGH|composed
+客厅|ke ting|41|HIGH|composed
+客户|ke hu|44|HIGH|composed
+客房|ke fang|42|HIGH|composed
+宫保鸡丁|gong bao ji ding|1311|HIGH|composed
+宫保鸡丁|gong bao ji ding|1311|HIGH|composed
+家|jia|1|HIGH|composed
+家|jia|1|HIGH|composed
+家人|jia ren|12|HIGH|composed
+家务|jia wu|14|HIGH|composed
+家庭|jia ting|12|HIGH|composed
+家庭聚会|jia ting ju hui|1244|HIGH|composed
+家里|jia li|13|HIGH|composed
+容易|rong yi|24|HIGH|composed
+宾馆|bin guan|13|HIGH|composed
+宿舍|su she|43|HIGH|composed
+寄|ji|4|HIGH|composed
+寄明信片|ji ming xin pian|4244|HIGH|composed
+富人|fu ren|42|HIGH|composed
+对不起|dui bu qi|443|HIGH|composed
+对面|dui mian|44|HIGH|composed
+小丑|xiao chou|33|HIGH|composed
+小号|xiao hao|34|HIGH|composed
+小吃|xiao chi|31|HIGH|composed
+小吃|xiao chi|31|HIGH|composed
+小名|xiao ming|32|HIGH|composed
+小城|xiao cheng|32|HIGH|composed
+小学|xiao xue|32|HIGH|composed
+小孩|xiao hai|32|HIGH|composed
+小时|xiao shi|32|HIGH|composed
+小汽车|xiao qi che|341|HIGH|composed
+小说|xiao shuo|31|HIGH|composed
+少|shao|3|HIGH|composed
+少|shao|3|HIGH|composed
+少|shao|3|HIGH|composed
+少喝酒|shao he jiu|313|HIGH|explicit
+少工作|shao gong zuo|314|HIGH|composed
+少待在家|shao dai zai jia|3141|HIGH|explicit
+尝|chang|2|HIGH|explicit
+尝一下|chang yi xia|224|HIGH|composed
+尝一尝|chang yi chang|242|HIGH|explicit
+尝尝|chang chang|25|HIGH|lexicon
+就|jiu|4|HIGH|composed
+就|jiu|4|HIGH|composed
+就|jiu|4|HIGH|explicit
+就|jiu|4|HIGH|composed
+就可以|jiu ke yi|433|HIGH|composed
+就是|jiu shi|44|HIGH|composed
+就来问我|jiu lai wen wo|4243|HIGH|composed
+尽地主之谊|jin di zhu zhi yi|44314|HIGH|lexicon
+层|ceng|2|HIGH|composed
+山|shan|1|HIGH|composed
+山西|shan xi|11|HIGH|composed
+工作|gong zuo|14|HIGH|composed
+工作室|gong zuo shi|144|HIGH|composed
+工作时间|gong zuo shi jian|1421|HIGH|composed
+工作聚会|gong zuo ju hui|1444|HIGH|composed
+工具|gong ju|14|HIGH|composed
+工具人|gong ju ren|142|HIGH|composed
+工程师|gong cheng shi|121|HIGH|composed
+左右|zuo you|34|HIGH|composed
+左立|zuo li|34|HIGH|composed
+左边|zuo bian|31|HIGH|composed
+左边|zuo bian|31|HIGH|composed
+差不多|cha bu duo|441|HIGH|composed
+已经|yi jing|31|HIGH|composed
+已经|yi jing|31|HIGH|composed
+巾|jin|1|HIGH|explicit
+布达佩斯|bu da pei si|4241|HIGH|composed
+帅|shuai|4|HIGH|composed
+希望|xi wang|14|HIGH|composed
+希望|xi wang|14|HIGH|composed
+带|dai|4|HIGH|composed
+帮|bang|1|HIGH|composed
+帮一个忙|bang yi ge mang|1242|HIGH|composed
+帮助|bang zhu|14|HIGH|composed
+帮忙|bang mang|12|HIGH|composed
+帮忙|bang mang|12|HIGH|composed
+常常|chang chang|22|HIGH|composed
+常常|chang chang|22|HIGH|composed
+帽子|mao zi|45|HIGH|composed
+帽子|mao zi|45|HIGH|composed
+干什么|gan shen me|425|HIGH|composed
+干净|gan jing|14|HIGH|lexicon
+干豆|gan dou|14|HIGH|lexicon
+平时|ping shi|22|HIGH|composed
+年|nian|2|HIGH|composed
+年轻|nian qing|21|HIGH|composed
+幸福|xing fu|42|HIGH|composed
+幸运|xing yun|44|HIGH|composed
+幼儿园|you er yuan|422|HIGH|composed
+幽默|you mo|14|HIGH|composed
+广告|guang gao|34|HIGH|composed
+广场|guang chang|33|HIGH|composed
+广州|guang zhou|31|HIGH|composed
+庆祝|qing zhu|44|HIGH|composed
+应该|ying gai|11|HIGH|composed
+应该往|ying gai wang|113|HIGH|composed
+店员|dian yuan|42|HIGH|composed
+建议|jian yi|44|HIGH|composed
+开|kai|1|HIGH|composed
+开|kai|1|HIGH|composed
+开会|kai hui|14|HIGH|composed
+开夜车|kai ye che|141|HIGH|composed
+开始|kai shi|13|HIGH|composed
+开心|kai xin|11|HIGH|composed
+开玩笑|kai wan xiao|124|HIGH|composed
+开药|kai yao|14|HIGH|composed
+开车|kai che|11|HIGH|composed
+弟弟|di di|45|HIGH|lexicon
+张|zhang|1|HIGH|composed
+张总|zhang zong|13|HIGH|composed
+弹琴|tan qin|22|HIGH|lexicon
+当地|dang di|14|HIGH|lexicon
+当然|dang ran|12|HIGH|composed
+录视频|lu shi pin|442|HIGH|composed
+录音|lu yin|41|HIGH|composed
+彩虹|cai hong|32|HIGH|composed
+往左走|wang zuo zou|333|HIGH|composed
+待|dai|1|HIGH|explicit
+很|hen|3|HIGH|composed
+很久|hen jiu|33|HIGH|composed
+很乱|hen luan|34|HIGH|composed
+很大一份|hen da yi fen|3424|HIGH|composed
+很幸运|hen xing yun|344|HIGH|composed
+很快|hen kuai|34|HIGH|composed
+很怕晒黑|hen pa shai hei|3441|HIGH|composed
+很想你们|hen xiang ni men|3335|HIGH|composed
+很抱歉|hen bao qian|344|HIGH|composed
+很长时间|hen chang shi jian|3221|HIGH|lexicon
+徒步|tu bu|24|HIGH|composed
+徒步旅行|tu bu lü xing|2432|HIGH|composed
+得|de|5|HIGH|lexicon
+得|de|5|HIGH|explicit
+得|de|5|HIGH|explicit
+德国|de guo|22|HIGH|composed
+心|xin|1|HIGH|composed
+心情|xin qing|12|HIGH|composed
+心意|xin yi|14|HIGH|composed
+忘记|wang ji|44|HIGH|composed
+忘记|wang ji|44|HIGH|composed
+忙|mang|2|HIGH|composed
+忙着做什么|mang zhe zuo shen me|25425|HIGH|composed
+忧虑|you lü|14|HIGH|composed
+快|kuai|4|HIGH|composed
+快一点儿|kuai yi dian er|4435|HIGH|lexicon
+快乐|kuai le|44|HIGH|composed
+怎么做|zen me zuo|354|HIGH|composed
+怎么去|zen me qu|354|HIGH|composed
+怎么样|zen me yang|354|HIGH|composed
+怎么走|zen me zou|353|HIGH|composed
+怕|pa|4|HIGH|composed
+怕光|pa guang|41|HIGH|composed
+急|ji|2|HIGH|explicit
+性|xing|4|HIGH|composed
+性别|xing bie|42|HIGH|composed
+总是|zong shi|34|HIGH|composed
+恐怖片|kong bu pian|324|HIGH|composed
+恐龙|kong long|32|HIGH|composed
+恭喜|gong xi|13|HIGH|composed
+恶心|e xin|41|HIGH|composed
+情人|qing ren|22|HIGH|composed
+情人节|qing ren jie|222|HIGH|composed
+惊喜|jing xi|13|HIGH|composed
+惊悚片|jing song pian|134|HIGH|composed
+想|xiang|3|HIGH|composed
+想吃什么|xiang chi shen me|3125|HIGH|composed
+想好|xiang hao|33|HIGH|composed
+想家|xiang jia|31|HIGH|composed
+想念|xiang nian|34|HIGH|composed
+意大利|yi da li|444|HIGH|composed
+意思|yi si|41|HIGH|composed
+感冒|gan mao|34|HIGH|composed
+慢|man|4|HIGH|composed
+慢一点儿|man yi dian er|4435|HIGH|lexicon
+戏剧|xi ju|44|HIGH|composed
+成都|cheng du|21|HIGH|lexicon
+成龙|cheng long|22|HIGH|composed
+我一会儿去|wo yi hui er qu|32454|HIGH|lexicon
+我准备好了|wo zhun bei hao le|33435|HIGH|composed
+我去一会儿|wo qu yi hui er|34245|HIGH|lexicon
+我总是去旅游|wo zong shi qu lü you|334432|HIGH|composed
+或|huo|4|HIGH|composed
+或者|huo zhe|43|HIGH|composed
+或者|huo zhe|43|HIGH|composed
+戴|dai|4|HIGH|composed
+房卡|fang ka|23|HIGH|composed
+房子|fang zi|25|HIGH|composed
+房间|fang jian|21|HIGH|composed
+房间|fang jian|21|HIGH|composed
+所以|suo yi|33|HIGH|composed
+扁豆|bian dou|34|HIGH|composed
+扇子|shan zi|45|HIGH|composed
+手工|shou gong|31|HIGH|composed
+手游|shou you|32|HIGH|composed
+手电筒|shou dian tong|343|HIGH|composed
+手表|shou biao|33|HIGH|composed
+才|cai|2|HIGH|composed
+打七五折|da qi wu zhe|3132|HIGH|composed
+打乒乓球|da ping pang qiu|3112|HIGH|composed
+打伞|da san|33|HIGH|composed
+打包|da bao|31|HIGH|composed
+打工|da gong|31|HIGH|composed
+打扫|da sao|33|HIGH|composed
+打扫|da sao|33|HIGH|composed
+打扫房间|da sao fang jian|3321|HIGH|composed
+打折|da zhe|32|HIGH|composed
+打折|da zhe|32|HIGH|composed
+打球|da qiu|32|HIGH|composed
+打电话|da dian hua|344|HIGH|composed
+打算|da suan|34|HIGH|composed
+打篮球|da lan qiu|322|HIGH|composed
+打网球|da wang qiu|332|HIGH|composed
+打车|da che|31|HIGH|composed
+打针|da zhen|31|HIGH|composed
+扫码|sao ma|33|HIGH|composed
+找|zhao|3|HIGH|composed
+找不到|zhao bu dao|324|HIGH|composed
+找到|zhao dao|34|HIGH|composed
+把|ba|3|HIGH|composed
+把|ba|3|HIGH|composed
+护照|hu zhao|44|HIGH|composed
+抱佛脚|bao fu jiao|423|HIGH|composed
+抽烟|chou yan|11|HIGH|composed
+担心|dan xin|11|HIGH|composed
+拉小提琴|la xiao ti qin|1322|HIGH|composed
+拍|pai|1|HIGH|explicit
+拍别人|pai bie ren|122|HIGH|composed
+拍家人|pai jia ren|112|HIGH|composed
+拍得很可爱|pai de hen ke ai|15334|HIGH|lexicon
+拍照|pai zhao|14|HIGH|composed
+拍照|pai zhao|14|HIGH|composed
+拍花儿|pai hua er|115|HIGH|lexicon
+拍风景|pai feng jing|113|HIGH|composed
+招待会|zhao dai hui|144|HIGH|composed
+拿|na|2|HIGH|composed
+拿|na|2|HIGH|composed
+拿手|na shou|23|HIGH|composed
+拿手菜|na shou cai|234|HIGH|composed
+指环王|zhi huan wang|322|HIGH|composed
+按时吃饭|an shi chi fan|4214|HIGH|composed
+换|huan|4|HIGH|composed
+换了|huan le|45|HIGH|composed
+排骨|pai gu|23|HIGH|composed
+接|jie|1|HIGH|composed
+接|jie|1|HIGH|composed
+接电话|jie dian hua|144|HIGH|composed
+推荐|tui jian|14|HIGH|composed
+操场|cao chang|13|HIGH|composed
+支|zhi|1|HIGH|composed
+收到|shou dao|14|HIGH|composed
+收拾|shou shi|12|HIGH|composed
+改天|gai tian|31|HIGH|composed
+放|fang|4|HIGH|composed
+放|fang|4|HIGH|composed
+放假|fang jia|43|HIGH|composed
+放手|fang shou|43|HIGH|composed
+故宫|gu gong|41|HIGH|composed
+教|jiao|4|HIGH|composed
+教堂|jiao tang|42|HIGH|composed
+散步|san bu|44|HIGH|composed
+数学|shu xue|42|HIGH|composed
+文学|wen xue|22|HIGH|composed
+斑马|ban ma|13|HIGH|composed
+斤|jin|1|HIGH|composed
+斯洛伐克|si luo fa ke|1424|HIGH|composed
+新同学|xin tong xue|122|HIGH|composed
+新年|xin nian|12|HIGH|composed
+新西兰|xin xi lan|112|HIGH|composed
+新闻|xin wen|12|HIGH|composed
+新鲜|xin xian|11|HIGH|composed
+方便|fang bian|14|HIGH|composed
+方便面|fang bian mian|144|HIGH|composed
+旁边|pang bian|21|HIGH|composed
+旁边|pang bian|21|HIGH|composed
+旅游|lü you|32|HIGH|composed
+旅游|lü you|32|HIGH|composed
+旅游大巴|lü you da ba|3241|HIGH|composed
+旅行|lü xing|32|HIGH|composed
+旗袍|qi pao|22|HIGH|composed
+无花果|wu hua guo|213|HIGH|composed
+无花果干|wu hua guo gan|2131|HIGH|lexicon
+日内瓦|ri nei wa|443|HIGH|composed
+日子|ri zi|45|HIGH|composed
+日本|ri ben|43|HIGH|composed
+早|zao|3|HIGH|composed
+早上|zao shang|34|HIGH|composed
+早了|zao le|35|HIGH|composed
+早日康复|zao ri kang fu|3414|HIGH|composed
+早日见|zao ri jian|344|HIGH|composed
+早睡早起|zao shui zao qi|3433|HIGH|composed
+早饭|zao fan|34|HIGH|composed
+早高峰|zao gao feng|311|HIGH|composed
+时候|shi hou|24|HIGH|composed
+时差|shi cha|21|HIGH|lexicon
+时间|shi jian|21|HIGH|composed
+明信片|ming xin pian|244|HIGH|composed
+明天|ming tian|21|HIGH|composed
+明天|ming tian|21|HIGH|composed
+星期六|xing qi liu|114|HIGH|composed
+春天|chun tian|11|HIGH|composed
+春节|chun jie|12|HIGH|composed
+昨天|zuo tian|21|HIGH|composed
+是|shi|4|HIGH|composed
+是啊|shi a|45|HIGH|composed
+是的|shi de|45|HIGH|composed
+是谁|shi shui|42|HIGH|composed
+晚|wan|3|HIGH|composed
+晚一点儿|wan yi dian er|3435|HIGH|lexicon
+晚上|wan shang|34|HIGH|composed
+晚了|wan le|35|HIGH|composed
+晚安|wan an|31|HIGH|composed
+晚秋|wan qiu|31|HIGH|composed
+晚饭|wan fan|34|HIGH|composed
+晚高峰|wan gao feng|311|HIGH|composed
+景点|jing dian|33|HIGH|composed
+景点大巴|jing dian da ba|3341|HIGH|composed
+景观|jing guan|31|HIGH|composed
+晴天|qing tian|21|HIGH|composed
+晴天|qing tian|21|HIGH|composed
+晴天|qing tian|21|HIGH|composed
+暖和|nuan he|32|HIGH|composed
+暖气|nuan qi|34|HIGH|composed
+曲子|qu zi|35|HIGH|lexicon
+更|geng|4|HIGH|composed
+更喜欢|geng xi huan|435|HIGH|lexicon
+更方便|geng fang bian|414|HIGH|composed
+最|zui|4|HIGH|composed
+最近|zui jin|44|HIGH|composed
+最近|zui jin|44|HIGH|composed
+最近|zui jin|44|HIGH|composed
+月|yue|4|HIGH|composed
+月亮|yue liang|45|HIGH|lexicon
+月票|yue piao|44|HIGH|composed
+月饼|yue bing|43|HIGH|composed
+有一点|you yi dian|343|HIGH|composed
+有人|you ren|32|HIGH|composed
+有什么吃什么|you shen me chi shen me|325125|HIGH|composed
+有吃的吗|you chi de ma|3155|HIGH|composed
+有名|you ming|32|HIGH|composed
+有意思|you yi si|341|HIGH|composed
+有洁癖|you jie pi|323|HIGH|composed
+有点儿|you dian er|335|HIGH|lexicon
+有用|you yong|34|HIGH|composed
+有的|you de|35|HIGH|composed
+有的时候|you de shi hou|3524|HIGH|composed
+有的爱好一样|you de ai hao yi yang|354424|HIGH|lexicon
+有钱人|you qian ren|322|HIGH|composed
+有问题|you wen ti|342|HIGH|composed
+有雾|you wu|34|HIGH|composed
+有面包|you mian bao|341|HIGH|composed
+朋友|peng you|25|HIGH|lexicon
+朋友聚会|peng you ju hui|2544|HIGH|lexicon
+服务员|fu wu yuan|242|HIGH|composed
+本|ben|3|HIGH|composed
+本子|ben zi|35|HIGH|composed
+机会|ji hui|14|HIGH|composed
+机会|ji hui|14|HIGH|composed
+机场|ji chang|13|HIGH|composed
+李总|li zong|33|HIGH|composed
+李斯特|li si te|314|HIGH|composed
+杏子|xing zi|45|HIGH|composed
+杜丽|du li|44|HIGH|composed
+条|tiao|2|HIGH|explicit
+来|lai|2|HIGH|composed
+来|lai|2|HIGH|composed
+杨梅|yang mei|22|HIGH|composed
+杯|bei|1|HIGH|composed
+杯子|bei zi|15|HIGH|composed
+极|ji|2|HIGH|composed
+果汁|guo zhi|31|HIGH|composed
+枣|zao|3|HIGH|composed
+柠檬|ning meng|22|HIGH|composed
+柠檬水|ning meng shui|223|HIGH|composed
+树|shu|4|HIGH|composed
+校友|xiao you|43|HIGH|composed
+校友会|xiao you hui|434|HIGH|composed
+样品|yang pin|43|HIGH|composed
+样子|yang zi|45|HIGH|composed
+桃子|tao zi|25|HIGH|composed
+桌子|zhuo zi|15|HIGH|composed
+桥|qiao|2|HIGH|composed
+梅子|mei zi|25|HIGH|composed
+梦|meng|4|HIGH|explicit
+梨|li|2|HIGH|composed
+棒|bang|4|HIGH|composed
+棕色|zong se|14|HIGH|composed
+棵|ke|1|HIGH|composed
+椰子|ye zi|15|HIGH|composed
+樱桃|ying tao|12|HIGH|composed
+樱花|ying hua|11|HIGH|composed
+橘子|ju zi|25|HIGH|composed
+橙子|cheng zi|25|HIGH|composed
+橙汁|cheng zhi|21|HIGH|composed
+橙色|cheng se|24|HIGH|composed
+欢迎|huan ying|12|HIGH|composed
+歌|ge|1|HIGH|composed
+歌剧院|ge ju yuan|144|HIGH|composed
+歌手|ge shou|13|HIGH|composed
+歌词|ge ci|12|HIGH|composed
+正在|zheng zai|44|HIGH|composed
+正好|zheng hao|43|HIGH|composed
+正好|zheng hao|43|HIGH|composed
+正要|zheng yao|44|HIGH|composed
+母鸡|mu ji|31|HIGH|composed
+每天|mei tian|31|HIGH|composed
+每天|mei tian|31|HIGH|composed
+每月一次|mei yue yi ci|3424|HIGH|composed
+比|bi|3|HIGH|explicit
+比萨|bi sa|34|HIGH|composed
+比较|bi jiao|34|HIGH|composed
+毛|mao|2|HIGH|explicit
+毛衣|mao yi|21|HIGH|composed
+气泡水|qi pao shui|443|HIGH|composed
+气温|qi wen|41|HIGH|composed
+水平|shui ping|32|HIGH|composed
+水果|shui guo|33|HIGH|composed
+水盆羊肉|shui pen yang rou|3224|HIGH|composed
+水管|shui guan|33|HIGH|composed
+水管堵了|shui guan du le|3335|HIGH|composed
+汉匈词典|han xiong ci dian|4123|HIGH|composed
+汉堡|han bao|43|HIGH|composed
+汉字|han zi|44|HIGH|composed
+汉字|han zi|44|HIGH|composed
+汉语|han yu|43|HIGH|composed
+汤|tang|1|HIGH|composed
+汽油|qi you|42|HIGH|composed
+汽车|qi che|41|HIGH|composed
+汽车公司|qi che gong si|4111|HIGH|composed
+沙发|sha fa|11|HIGH|composed
+没关系|mei guan xi|215|HIGH|lexicon
+没意思|mei yi si|241|HIGH|composed
+没找到|mei zhao dao|234|HIGH|composed
+没用|mei yong|24|HIGH|composed
+没错儿|mei cuo er|245|HIGH|lexicon
+油|you|2|HIGH|composed
+油条|you tiao|22|HIGH|composed
+油泼面|you po mian|214|HIGH|composed
+法国|fa guo|32|HIGH|composed
+泡|pao|4|HIGH|composed
+泡泡糖|pao pao tang|442|HIGH|composed
+泡菜|pao cai|44|HIGH|composed
+泡菜汤|pao cai tang|441|HIGH|composed
+波兰|bo lan|12|HIGH|composed
+泳池|yong chi|32|HIGH|composed
+洁癖|jie pi|23|HIGH|composed
+洋葱|yang cong|21|HIGH|composed
+洗|xi|3|HIGH|composed
+洗手间|xi shou jian|331|HIGH|composed
+洗衣服|xi yi fu|315|HIGH|lexicon
+洗起来|xi qi lai|332|HIGH|composed
+浇水|jiao shui|13|HIGH|composed
+浪漫|lang man|44|HIGH|composed
+海|hai|3|HIGH|composed
+海边|hai bian|31|HIGH|composed
+涂|tu|2|HIGH|composed
+消息|xiao xi|15|HIGH|lexicon
+消防局|xiao fang ju|122|HIGH|composed
+清楚|qing chu|15|HIGH|lexicon
+渔人堡|yu ren bao|223|HIGH|composed
+渴|ke|3|HIGH|composed
+渴了|ke le|35|HIGH|composed
+游泳|you yong|23|HIGH|composed
+游泳馆|you yong guan|233|HIGH|composed
+游艇|you ting|23|HIGH|composed
+湿|shi|1|HIGH|composed
+湿豆|shi dou|14|HIGH|composed
+滑冰|hua bing|21|HIGH|composed
+滑冰|hua bing|21|HIGH|composed
+滑板|hua ban|23|HIGH|composed
+滑滑板|hua hua ban|223|HIGH|composed
+滑雪|hua xue|23|HIGH|composed
+滑雪橇|hua xue qiao|231|HIGH|composed
+满意|man yi|34|HIGH|composed
+漂亮|piao liang|45|HIGH|lexicon
+漂亮了|piao liang le|455|HIGH|lexicon
+漏水的问题|lou shui de wen ti|43542|HIGH|composed
+演唱会|yan chang hui|344|HIGH|composed
+澳大利亚|ao da li ya|4444|HIGH|composed
+火|huo|3|HIGH|composed
+火腿|huo tui|33|HIGH|composed
+火车|huo che|31|HIGH|composed
+火车站|huo che zhan|314|HIGH|composed
+火锅|huo guo|31|HIGH|composed
+火锅汤非常热|huo guo tang fei chang re|311124|HIGH|composed
+灰色|hui se|14|HIGH|composed
+炖|dun|4|HIGH|composed
+炖肉|dun rou|44|HIGH|composed
+炖肉|dun rou|44|HIGH|composed
+炖肉夹馍|dun rou jia mo|4412|HIGH|composed
+点|dian|3|HIGH|composed
+点|dian|3|HIGH|composed
+点|dian|3|HIGH|composed
+点|dian|3|HIGH|composed
+点单|dian dan|31|HIGH|composed
+点外卖|dian wai mai|344|HIGH|composed
+点菜|dian cai|34|HIGH|composed
+点酒|dian jiu|33|HIGH|composed
+烟|yan|1|HIGH|composed
+烤土豆|kao tu dou|334|HIGH|composed
+烤肋条|kao le tiao|312|HIGH|composed
+热|re|4|HIGH|composed
+热可可|re ke ke|433|HIGH|composed
+热水|re shui|43|HIGH|composed
+热身|re shen|41|HIGH|composed
+热闹|re nao|44|HIGH|composed
+然后|ran hou|24|HIGH|composed
+照片|zhao pian|44|HIGH|composed
+熊城|xiong cheng|22|HIGH|composed
+熟人|shu ren|22|HIGH|composed
+熨|yun|4|HIGH|explicit
+熨衣服|yun yi fu|415|HIGH|lexicon
+熬夜|ao ye|24|HIGH|composed
+燕麦粥|yan mai zhou|441|HIGH|composed
+燕麦粥|yan mai zhou|441|HIGH|composed
+燕麦粥|yan mai zhou|441|HIGH|composed
+爱|ai|4|HIGH|composed
+爱人|ai ren|42|HIGH|composed
+爱好|ai hao|44|HIGH|lexicon
+爱尔兰|ai er lan|432|HIGH|composed
+爱情|ai qing|42|HIGH|composed
+爱情片|ai qing pian|424|HIGH|composed
+爷爷|ye ye|25|HIGH|lexicon
+爸爸|ba ba|45|HIGH|lexicon
+爸爸|ba ba|45|HIGH|lexicon
+牙|ya|2|HIGH|explicit
+牙医|ya yi|21|HIGH|composed
+牛|niu|2|HIGH|composed
+牛仔裤|niu zi ku|234|HIGH|composed
+牛奶|niu nai|23|HIGH|composed
+牛奶|niu nai|23|HIGH|composed
+牛油果|niu you guo|223|HIGH|composed
+牛肉|niu rou|24|HIGH|composed
+牛肉干|niu rou gan|241|HIGH|lexicon
+牛角包|niu jiao bao|231|HIGH|composed
+物美价廉|wu mei jia lian|4342|HIGH|composed
+特别|te bie|42|HIGH|composed
+狂欢节|kuang huan jie|212|HIGH|composed
+狗|gou|3|HIGH|composed
+狮子|shi zi|15|HIGH|composed
+猪|zhu|1|HIGH|composed
+猪肉|zhu rou|14|HIGH|composed
+猪蹄|zhu ti|12|HIGH|composed
+猫|mao|1|HIGH|composed
+猴|hou|2|HIGH|composed
+玩|wan|2|HIGH|composed
+玩具|wan ju|24|HIGH|composed
+玩手机|wan shou ji|231|HIGH|composed
+玩笑|wan xiao|24|HIGH|composed
+玫瑰花|mei gui hua|251|HIGH|lexicon
+环境|huan jing|24|HIGH|composed
+环球旅游|huan qiu lü you|2232|HIGH|composed
+现价|xian jia|44|HIGH|composed
+现金|xian jin|41|HIGH|composed
+理发店|li fa dian|314|HIGH|composed
+瓶|ping|2|HIGH|explicit
+甜|tian|2|HIGH|composed
+甜甜的笑容|tian tian de xiao rong|22542|HIGH|composed
+生人|sheng ren|12|HIGH|composed
+生日|sheng ri|14|HIGH|composed
+生活|sheng huo|12|HIGH|composed
+生活照|sheng huo zhao|124|HIGH|composed
+生病|sheng bing|14|HIGH|composed
+生菜|sheng cai|14|HIGH|composed
+用|yong|4|HIGH|composed
+用|yong|4|HIGH|composed
+电子邮件|dian zi you jian|4524|HIGH|composed
+电影|dian ying|43|HIGH|composed
+电影院|dian ying yuan|434|HIGH|composed
+电灯|dian deng|41|HIGH|composed
+电脑|dian nao|43|HIGH|composed
+电视|dian shi|44|HIGH|composed
+电视剧|dian shi ju|444|HIGH|composed
+男|nan|2|HIGH|composed
+男孩|nan hai|22|HIGH|composed
+男性|nan xing|24|HIGH|composed
+男朋友|nan peng you|225|HIGH|lexicon
+男生|nan sheng|21|HIGH|composed
+画家|hua jia|41|HIGH|composed
+画画|hua hua|44|HIGH|composed
+留学|liu xue|22|HIGH|composed
+疼|teng|2|HIGH|explicit
+疼不疼|teng bu teng|255|HIGH|lexicon
+疾病|ji bing|24|HIGH|composed
+病人|bing ren|42|HIGH|composed
+病好了|bing hao le|435|HIGH|composed
+病好了吗|bing hao le ma|4355|HIGH|composed
+瘦|shou|4|HIGH|composed
+瘦了|shou le|45|HIGH|composed
+白天|bai tian|21|HIGH|composed
+白色|bai se|24|HIGH|composed
+白菜|bai cai|24|HIGH|composed
+白菜|bai cai|24|HIGH|composed
+白葡萄酒|bai pu tao jiu|2223|HIGH|composed
+白雪公主|bai xue gong zhu|2313|HIGH|composed
+白马王子|bai ma wang zi|2325|HIGH|composed
+百万|bai wan|34|HIGH|composed
+百分之|bai fen zhi|311|HIGH|composed
+百分之二十|bai fen zhi er shi|31142|HIGH|composed
+百分之二十七|bai fen zhi er shi qi|311421|HIGH|composed
+百合|bai he|32|HIGH|composed
+盆|pen|2|HIGH|composed
+盐|yan|2|HIGH|composed
+盒|he|2|HIGH|composed
+盒子|he zi|25|HIGH|composed
+盖勒赫山|gai lei he shan|4141|HIGH|composed
+盘|pan|2|HIGH|composed
+直走|zhi zou|23|HIGH|composed
+相信|xiang xin|14|HIGH|composed
+看书|kan shu|41|HIGH|composed
+看望|kan wang|44|HIGH|composed
+看来|kan lai|42|HIGH|composed
+看流浪狗|kan liu lang gou|4243|HIGH|composed
+看电影|kan dian ying|443|HIGH|composed
+看看|kan kan|45|HIGH|lexicon
+看见|kan jian|44|HIGH|composed
+看起来|kan qi lai|432|HIGH|composed
+真|zhen|1|HIGH|composed
+真的吗|zhen de ma|155|HIGH|composed
+真直|zhen zhi|12|HIGH|composed
+眼睛|yan jing|35|HIGH|lexicon
+眼镜|yan jing|34|HIGH|composed
+着|zhe|5|HIGH|composed
+着急|zhao ji|22|HIGH|lexicon
+着急|zhao ji|22|HIGH|lexicon
+睡觉|shui jue|42|HIGH|composed
+知了|zhi liao|13|HIGH|lexicon
+知道|zhi dao|15|HIGH|lexicon
+短|duan|3|HIGH|composed
+短|duan|3|HIGH|explicit
+短点儿|duan dian er|335|HIGH|lexicon
+短裙|duan qun|32|HIGH|composed
+短裤|duan ku|34|HIGH|composed
+矮|ai|3|HIGH|explicit
+碗|wan|3|HIGH|explicit
+碗|wan|3|HIGH|explicit
+礼物|li wu|34|HIGH|composed
+礼盒|li he|32|HIGH|composed
+祝|zhu|4|HIGH|composed
+票|piao|4|HIGH|explicit
+离|li|2|HIGH|composed
+秋天|qiu tian|11|HIGH|composed
+种|zhong|3|HIGH|explicit
+科幻小说|ke huan xiao shuo|1431|HIGH|composed
+空调|kong diao|14|HIGH|composed
+穿|chuan|1|HIGH|explicit
+穿得这么少|chuan de zhe me shao|15453|HIGH|lexicon
+穿衣服|chuan yi fu|115|HIGH|lexicon
+突然|tu ran|12|HIGH|composed
+窄|zhai|3|HIGH|composed
+站|zhan|4|HIGH|composed
+站|zhan|4|HIGH|composed
+竹笋|zhu sun|23|HIGH|composed
+笑容|xiao rong|42|HIGH|composed
+笔|bi|3|HIGH|composed
+第一次|di yi ci|424|HIGH|composed
+第二件五折|di er jian wu zhe|44432|HIGH|composed
+第二件半价|di er jian ban jia|44444|HIGH|composed
+等|deng|3|HIGH|composed
+等红灯|deng hong deng|321|HIGH|composed
+筷子|kuai zi|45|HIGH|composed
+签证|qian zheng|14|HIGH|composed
+简单|jian dan|31|HIGH|composed
+篮球场|lan qiu chang|223|HIGH|composed
+米|mi|3|HIGH|composed
+米饭|mi fan|34|HIGH|composed
+粉色|fen se|34|HIGH|composed
+粥|zhou|1|HIGH|composed
+糖|tang|2|HIGH|composed
+糖果|tang guo|23|HIGH|composed
+系|xi|4|HIGH|composed
+紧张|jin zhang|31|HIGH|composed
+紫色|zi se|34|HIGH|composed
+累|lei|4|HIGH|composed
+红枣茶|hong zao cha|232|HIGH|composed
+红灯|hong deng|21|HIGH|composed
+红烧肉|hong shao rou|214|HIGH|composed
+红色|hong se|24|HIGH|composed
+红茶|hong cha|22|HIGH|composed
+红葡萄酒|hong pu tao jiu|2223|HIGH|composed
+纪念品|ji nian pin|443|HIGH|composed
+纸|zhi|3|HIGH|composed
+纸巾|zhi jin|31|HIGH|composed
+线|xian|4|HIGH|composed
+练习|lian xi|42|HIGH|composed
+练功夫|lian gong fu|411|HIGH|composed
+组|zu|3|HIGH|explicit
+终于|zhong yu|12|HIGH|composed
+经常|jing chang|12|HIGH|composed
+经过|jing guo|14|HIGH|composed
+结婚|jie hun|21|HIGH|composed
+给|gei|3|HIGH|composed
+给家人拍照|gei jia ren pai zhao|31214|HIGH|composed
+绳子|sheng zi|25|HIGH|composed
+绿灯|lü deng|41|HIGH|composed
+绿色|lü se|44|HIGH|composed
+绿豆汤|lü dou tang|441|HIGH|composed
+网|wang|3|HIGH|composed
+网上|wang shang|34|HIGH|composed
+网上聊天|wang shang liao tian|3421|HIGH|composed
+网上面试|wang shang mian shi|3444|HIGH|composed
+网剧|wang ju|34|HIGH|composed
+网游|wang you|32|HIGH|composed
+网球|wang qiu|32|HIGH|composed
+网球场|wang qiu chang|323|HIGH|composed
+网络|wang luo|34|HIGH|composed
+网络游戏|wang luo you xi|3424|HIGH|composed
+羊|yang|2|HIGH|composed
+羊肉汤泡馍|yang rou tang pao mo|24142|HIGH|composed
+美|mei|3|HIGH|composed
+美国|mei guo|32|HIGH|composed
+美术馆|mei shu guan|343|HIGH|composed
+美食|mei shi|32|HIGH|composed
+羡慕|xian mu|44|HIGH|composed
+羽毛球馆|yu mao qiu guan|3223|HIGH|composed
+翻毛鸡|fan mao ji|121|HIGH|composed
+老公|lao gong|31|HIGH|composed
+老同学|lao tong xue|322|HIGH|composed
+老婆|lao po|32|HIGH|composed
+老师|lao shi|31|HIGH|composed
+老虎|lao hu|33|HIGH|composed
+考场|kao chang|33|HIGH|composed
+考试|kao shi|34|HIGH|composed
+考试|kao shi|34|HIGH|composed
+而且|er qie|23|HIGH|composed
+耶稣|ye su|21|HIGH|composed
+聊天|liao tian|21|HIGH|composed
+聊天的|liao tian de|215|HIGH|composed
+聊工作|liao gong zuo|214|HIGH|composed
+聊得很好|liao de hen hao|2533|HIGH|lexicon
+聊得来|liao de lai|252|HIGH|lexicon
+聊房子|liao fang zi|225|HIGH|composed
+聊朋友|liao peng you|225|HIGH|lexicon
+聊运动|liao yun dong|244|HIGH|composed
+职位|zhi wei|24|HIGH|composed
+聚会|ju hui|44|HIGH|composed
+聚餐|ju can|41|HIGH|composed
+聪明|cong ming|15|HIGH|lexicon
+肉|rou|4|HIGH|composed
+肘子|zhou zi|35|HIGH|composed
+肚子饿了|du zi e le|4545|HIGH|composed
+胖|pang|4|HIGH|composed
+胖了|pang le|45|HIGH|composed
+胡萝卜|hu luo bo|225|HIGH|lexicon
+胳膊|ge bo|15|HIGH|lexicon
+能|neng|2|HIGH|composed
+脸|lian|3|HIGH|composed
+脸书|lian shu|31|HIGH|composed
+腿|tui|3|HIGH|composed
+自己|zi ji|43|HIGH|composed
+自拍|zi pai|41|HIGH|composed
+自由|zi you|42|HIGH|composed
+自行车|zi xing che|421|HIGH|composed
+臭豆腐|chou dou fu|445|HIGH|lexicon
+舒服|shu fu|15|HIGH|lexicon
+舒服|shu fu|15|HIGH|lexicon
+船|chuan|2|HIGH|composed
+节|jie|2|HIGH|composed
+节日|jie ri|24|HIGH|composed
+节日上|jie ri shang|244|HIGH|composed
+芒果|mang guo|23|HIGH|composed
+芝士面包|zhi shi mian bao|1441|HIGH|composed
+花|hua|1|HIGH|composed
+花太长时间|hua tai chang shi jian|14221|HIGH|lexicon
+花心思教汉语|hua xin si jiao han yu|111443|HIGH|composed
+花生|hua sheng|11|HIGH|composed
+花生米|hua sheng mi|113|HIGH|composed
+花田|hua tian|12|HIGH|composed
+苦|ku|3|HIGH|composed
+苦|ku|3|HIGH|explicit
+英国|ying guo|12|HIGH|composed
+英国|ying guo|12|HIGH|composed
+英语|ying yu|13|HIGH|composed
+英雄广场|ying xiong guang chang|1233|HIGH|composed
+苹果|ping guo|23|HIGH|composed
+苹果汁|ping guo zhi|231|HIGH|composed
+茄子|jia zi|15|HIGH|composed
+茄子|jia zi|15|HIGH|composed
+茶|cha|2|HIGH|composed
+茶叶|cha ye|24|HIGH|composed
+茶馆|cha guan|23|HIGH|composed
+草场|cao chang|33|HIGH|composed
+草莓|cao mei|32|HIGH|composed
+荔枝|li zhi|41|HIGH|composed
+荞麦|qiao mai|24|HIGH|composed
+药|yao|4|HIGH|explicit
+药草|yao cao|43|HIGH|composed
+药草茶|yao cao cha|432|HIGH|composed
+荷兰|he lan|22|HIGH|composed
+莲子|lian zi|25|HIGH|composed
+莲藕|lian ou|23|HIGH|composed
+菊花茶|ju hua cha|212|HIGH|composed
+菜|cai|4|HIGH|composed
+菜单|cai dan|41|HIGH|composed
+菠菜|bo cai|14|HIGH|composed
+菠萝|bo luo|12|HIGH|composed
+萨拉米|sa la mi|413|HIGH|composed
+葡萄|pu tao|22|HIGH|composed
+葡萄干|pu tao gan|251|HIGH|lexicon
+蓝色|lan se|24|HIGH|composed
+蓝莓|lan mei|22|HIGH|composed
+蔬菜|shu cai|14|HIGH|composed
+蔬菜|shu cai|14|HIGH|composed
+蘑菇|mo gu|25|HIGH|lexicon
+虎|hu|3|HIGH|composed
+虎皮蛋糕|hu pi dan gao|3241|HIGH|composed
+虫|chong|2|HIGH|composed
+蛇|she|2|HIGH|composed
+蛋煎面包|dan jian mian bao|4141|HIGH|composed
+蛋糕|dan gao|41|HIGH|composed
+蛋糕店|dan gao dian|414|HIGH|composed
+行人|xing ren|22|HIGH|composed
+行李箱|xing li xiang|231|HIGH|composed
+衣帽间|yi mao jian|241|HIGH|composed
+衣服|yi fu|15|HIGH|lexicon
+衬衫|chen shan|41|HIGH|composed
+衬衫|chen shan|41|HIGH|composed
+袜子|wa zi|45|HIGH|composed
+被取消了|bei qu xiao le|4315|HIGH|composed
+被裁员|bei cai yuan|422|HIGH|composed
+裙子|qun zi|25|HIGH|composed
+裤子|ku zi|45|HIGH|composed
+西单|xi dan|11|HIGH|composed
+西安|xi an|11|HIGH|composed
+西瓜|xi gua|11|HIGH|composed
+西红柿|xi hong shi|124|HIGH|composed
+西红柿汤|xi hong shi tang|1241|HIGH|composed
+西红柿鸡蛋汤|xi hong shi ji dan tang|124141|HIGH|composed
+西药|xi yao|14|HIGH|composed
+西装|xi zhuang|11|HIGH|composed
+要|yao|4|HIGH|composed
+要|yao|4|HIGH|composed
+要多休息|yao duo xiu xi|4115|HIGH|lexicon
+要是|yao shi|44|HIGH|composed
+见|jian|4|HIGH|composed
+见到|jian dao|44|HIGH|composed
+见面|jian mian|44|HIGH|composed
+视频|shi pin|42|HIGH|composed
+觉得|jue de|25|HIGH|lexicon
+觉得|jue de|25|HIGH|lexicon
+觉得|jue de|25|HIGH|lexicon
+角|jiao|3|HIGH|explicit
+警察局|jing cha ju|322|HIGH|composed
+认字|ren zi|44|HIGH|composed
+让|rang|4|HIGH|composed
+记得|ji de|45|HIGH|lexicon
+讲价|jiang jia|34|HIGH|composed
+诊所|zhen suo|33|HIGH|composed
+试一试|shi yi shi|424|HIGH|composed
+试衣间|shi yi jian|441|HIGH|composed
+试试|shi shi|45|HIGH|lexicon
+诗|shi|1|HIGH|composed
+诗人|shi ren|12|HIGH|composed
+诗歌|shi ge|11|HIGH|composed
+诗歌|shi ge|11|HIGH|composed
+诗经|shi jing|11|HIGH|composed
+话|hua|4|HIGH|composed
+说|shuo|1|HIGH|composed
+说|shuo|1|HIGH|composed
+说话|shuo hua|14|HIGH|composed
+请你帮我拍照|qing ni bang wo pai zhao|331314|HIGH|composed
+请假|qing jia|33|HIGH|composed
+请和我说一下|qing he wo shuo yi xia|323124|HIGH|composed
+请找到|qing zhao dao|334|HIGH|composed
+请给我拍照|qing gei wo pai zhao|33314|HIGH|composed
+请问|qing wen|34|HIGH|composed
+读|du|2|HIGH|composed
+课|ke|4|HIGH|composed
+谢谢|xie xie|45|HIGH|lexicon
+豆浆|dou jiang|41|HIGH|composed
+豆浆机|dou jiang ji|411|HIGH|composed
+豌豆|wan dou|14|HIGH|composed
+贝|bei|4|HIGH|composed
+账单|zhang dan|41|HIGH|composed
+贵|gui|4|HIGH|composed
+赛格德|sai ge de|422|HIGH|composed
+走|zou|3|HIGH|explicit
+走路|zou lu|34|HIGH|composed
+起床|qi chuang|32|HIGH|composed
+起来|qi lai|32|HIGH|composed
+起飞|qi fei|31|HIGH|composed
+超人|chao ren|12|HIGH|composed
+超市|chao shi|14|HIGH|composed
+越来越|yue lai yue|424|HIGH|composed
+跑步|pao bu|34|HIGH|composed
+跟|gen|1|HIGH|composed
+跟我来|gen wo lai|132|HIGH|composed
+路|lu|4|HIGH|composed
+跳舞|tiao wu|43|HIGH|composed
+踢球|ti qiu|12|HIGH|composed
+踢足球|ti zu qiu|122|HIGH|composed
+踢足球|ti zu qiu|122|HIGH|composed
+身份证|shen fen zheng|144|HIGH|composed
+身体|shen ti|13|HIGH|composed
+身体检查|shen ti jian cha|1332|HIGH|composed
+身高|shen gao|11|HIGH|composed
+车企|che qi|13|HIGH|explicit
+车让行人|che rang xing ren|1422|HIGH|composed
+软件|ruan jian|34|HIGH|composed
+辆|liang|4|HIGH|composed
+辆|liang|4|HIGH|explicit
+辣|la|4|HIGH|composed
+辣椒|la jiao|41|HIGH|composed
+过|guo|4|HIGH|composed
+过|guo|4|HIGH|composed
+过|guo|4|HIGH|composed
+过万圣节|guo wan sheng jie|4442|HIGH|composed
+过年|guo nian|42|HIGH|composed
+过得|guo de|45|HIGH|lexicon
+过生日|guo sheng ri|414|HIGH|composed
+运动|yun dong|44|HIGH|composed
+运动场|yun dong chang|443|HIGH|composed
+近|jin|4|HIGH|composed
+还是|hai shi|24|HIGH|composed
+还是|hai shi|24|HIGH|composed
+还是|hai shi|24|HIGH|composed
+还是|hai shi|24|HIGH|composed
+还是|hai shi|24|HIGH|composed
+还没|hai mei|22|HIGH|composed
+还没有|hai mei you|223|HIGH|composed
+这|zhe|4|HIGH|composed
+这个|zhe ge|44|HIGH|composed
+这个城市叫|zhe ge cheng shi jiao|44244|HIGH|composed
+这些|zhe xie|41|HIGH|composed
+这家店|zhe jia dian|414|HIGH|composed
+这里|zhe li|43|HIGH|composed
+进|jin|4|HIGH|composed
+远|yuan|3|HIGH|composed
+迟到|chi dao|24|HIGH|composed
+退休|tui xiu|41|HIGH|composed
+送人|song ren|42|HIGH|composed
+送别|song bie|42|HIGH|composed
+送礼物|song li wu|434|HIGH|composed
+送给|song gei|43|HIGH|composed
+逛|guang|4|HIGH|composed
+逛街|guang jie|41|HIGH|composed
+逛街|guang jie|41|HIGH|composed
+遇到|yu dao|44|HIGH|composed
+道路|dao lu|44|HIGH|composed
+遛流浪狗|liu liu lang gou|2243|HIGH|composed
+那个人|na ge ren|442|HIGH|composed
+邮件|you jian|24|HIGH|composed
+郁金香|yu jin xiang|411|HIGH|composed
+部|bu|4|HIGH|composed
+都|dou|1|HIGH|composed
+都写完了|dou xie wan le|1325|HIGH|composed
+都在打折|dou zai da zhe|1432|HIGH|composed
+酒|jiu|3|HIGH|composed
+酒店|jiu dian|34|HIGH|composed
+酒店|jiu dian|34|HIGH|composed
+酒馆|jiu guan|33|HIGH|composed
+酷|ku|4|HIGH|explicit
+酸|suan|1|HIGH|composed
+酸奶|suan nai|13|HIGH|composed
+醋|cu|4|HIGH|composed
+醒的时候|xing de shi hou|3524|HIGH|composed
+里面|li mian|34|HIGH|composed
+重|zhong|4|HIGH|composed
+重要|zhong yao|44|HIGH|composed
+野生酸面包|ye sheng suan mian bao|31141|HIGH|composed
+金色|jin se|14|HIGH|composed
+钱|qian|2|HIGH|composed
+铅笔|qian bi|13|HIGH|composed
+银行|yin xing|22|HIGH|composed
+银行卡|yin xing ka|223|HIGH|composed
+铺|pu|1|HIGH|explicit
+铺地砖|pu di zhuan|141|HIGH|lexicon
+错|cuo|4|HIGH|explicit
+错误代码|cuo wu dai ma|4443|HIGH|composed
+锻炼|duan lian|44|HIGH|composed
+长|zhang|3|LOW|composed
+长城|chang cheng|22|HIGH|lexicon
+长头发|chang tou fa|224|HIGH|lexicon
+长寿面|chang shou mian|244|HIGH|lexicon
+长靴|chang xue|21|HIGH|lexicon
+门票|men piao|24|HIGH|composed
+门禁卡|men jin ka|243|HIGH|composed
+问题|wen ti|42|HIGH|composed
+闻|wen|2|HIGH|composed
+阅读|yue du|42|HIGH|composed
+阳台|yang tai|22|HIGH|composed
+阴天|yin tian|11|HIGH|composed
+阴天|yin tian|11|HIGH|composed
+阴天|yin tian|11|HIGH|composed
+附近|fu jin|44|HIGH|composed
+陌生人|mo sheng ren|412|HIGH|composed
+陕西|shan xi|31|HIGH|composed
+院子|yuan zi|45|HIGH|composed
+除了|chu le|25|HIGH|composed
+陪|pei|2|HIGH|composed
+陶诗|tao shi|21|HIGH|composed
+难|nan|2|HIGH|composed
+难看|nan kan|24|HIGH|composed
+雨|yu|3|HIGH|composed
+雨天|yu tian|31|HIGH|composed
+雪|xue|3|HIGH|composed
+零件|ling jian|24|HIGH|composed
+雾|wu|4|HIGH|composed
+雾天|wu tian|41|HIGH|composed
+需要|xu yao|14|HIGH|composed
+非常|fei chang|12|HIGH|composed
+非常感谢|fei chang gan xie|1234|HIGH|composed
+面包|mian bao|41|HIGH|composed
+面包卷|mian bao juan|413|HIGH|composed
+面包店|mian bao dian|414|HIGH|composed
+面对面聊天|mian dui mian liao tian|44421|HIGH|composed
+面条|mian tiao|42|HIGH|composed
+面试|mian shi|44|HIGH|composed
+鞋|xie|2|HIGH|explicit
+鞋子|xie zi|25|HIGH|composed
+音乐|yin yue|14|HIGH|lexicon
+音乐会|yin yue hui|144|HIGH|lexicon
+音乐会|yin yue hui|144|HIGH|lexicon
+音乐会|yin yue hui|144|HIGH|lexicon
+音乐会门票|yin yue hui men piao|14424|HIGH|lexicon
+音乐家|yin yue jia|141|HIGH|lexicon
+项目|xiang mu|44|HIGH|composed
+项链|xiang lian|44|HIGH|composed
+预报|yu bao|44|HIGH|composed
+领养|ling yang|33|HIGH|composed
+领带|ling dai|34|HIGH|composed
+领英|ling ying|31|HIGH|composed
+颜色|yan se|24|HIGH|composed
+风|feng|1|HIGH|composed
+风扇|feng shan|14|HIGH|composed
+飞机|fei ji|11|HIGH|composed
+飞船|fei chuan|12|HIGH|composed
+食堂|shi tang|22|HIGH|composed
+食谱|shi pu|23|HIGH|composed
+餐馆|can guan|13|HIGH|composed
+饭|fan|4|HIGH|composed
+饭准备好了吗|fan zhun bei hao le ma|434355|HIGH|composed
+饭卡|fan ka|43|HIGH|composed
+饭店|fan dian|44|HIGH|composed
+饭馆|fan guan|43|HIGH|composed
+饱|bao|3|HIGH|composed
+饱了|bao le|35|HIGH|composed
+饺子|jiao zi|35|HIGH|composed
+饼干|bing gan|31|HIGH|lexicon
+饼干|bing gan|31|HIGH|lexicon
+饿|e|4|HIGH|composed
+饿了|e le|45|HIGH|composed
+首|shou|3|HIGH|composed
+首|shou|3|HIGH|composed
+首都|shou du|31|HIGH|lexicon
+香槟|xiang bin|11|HIGH|composed
+香港|xiang gang|13|HIGH|composed
+香肠|xiang chang|12|HIGH|composed
+香菇油菜|xiang gu you cai|1124|HIGH|composed
+香蕉|xiang jiao|11|HIGH|composed
+马|ma|3|HIGH|composed
+马到成功|ma dao cheng gong|3421|HIGH|composed
+驾照|jia zhao|44|HIGH|composed
+驾驶执照|jia shi zhi zhao|4324|HIGH|composed
+骄傲|jiao ao|14|HIGH|composed
+骑|qi|2|HIGH|composed
+骑自行车|qi zi xing che|2421|HIGH|composed
+高|gao|1|HIGH|composed
+魔方|mo fang|21|HIGH|composed
+鱼|yu|2|HIGH|composed
+鱼丸|yu wan|22|HIGH|composed
+鱼香肉丝|yu xiang rou si|2141|HIGH|composed
+鸟|niao|3|HIGH|composed
+鸡|ji|1|HIGH|composed
+鸡蛋|ji dan|14|HIGH|composed
+鸡蛋液煎面包|ji dan ye jian mian bao|144141|HIGH|composed
+鸭|ya|1|HIGH|composed
+麦片|mai pian|44|HIGH|composed
+黄山|huang shan|21|HIGH|composed
+黄油|huang you|22|HIGH|composed
+黄瓜|huang gua|21|HIGH|composed
+黄色|huang se|24|HIGH|composed
+黑狗|hei gou|13|HIGH|composed
+黑色|hei se|14|HIGH|composed
+鼠|shu|3|HIGH|composed
+鼻子|bi zi|25|HIGH|composed
+龙|long|2|HIGH|composed
+脸红|lian hong|32|HIGH|explicit
+猴子|hou zi|25|HIGH|composed
+屁股|pi gu|43|HIGH|composed
+更多设置|geng duo she zhi|4144|HIGH|explicit
+威化饼|wei hua bing|143|HIGH|explicit
+珍珠奶茶|zhen zhu nai cha|1135|HIGH|explicit
+鹅肉|e rou|24|HIGH|explicit

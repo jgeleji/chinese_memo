@@ -1,0 +1,119 @@
+# pinyin_overrides.txt — lexicon for the tone generator (greedy longest-match).
+# Format:  key|marked pinyin (space-separated syllables; neutral = no tone mark)
+# A "key" may be a whole word OR a sub-word; the generator substitutes the
+# longest matching key left-to-right, falling back to write_pinyin.txt per char.
+# Sandhi (一/不) is applied AFTER substitution, so give BASE tones for 一/不.
+#
+# These entries exist because write_pinyin.txt gives one reading per character,
+# which is wrong for polyphonic chars (多音字) and neutral-tone suffixes.
+
+# ===================== polyphonic corrections =====================
+# 便 pián in 便宜 (substring covers 便宜/便宜货/便宜一点儿/不贵也不便宜)
+便宜|pián yi
+# 乐 yuè in 音乐 family (substring covers 音乐/音乐会/音乐家/音乐会门票)
+音乐|yīn yuè
+交响乐|jiāo xiǎng yuè
+交响曲|jiāo xiǎng qǔ
+曲子|qǔ zi
+# 干 gān (干什么 stays gàn via table)
+干净|gān jìng
+干豆|gān dòu
+牛肉干|niú ròu gān
+葡萄干|pú tao gān
+无花果干|wú huā guǒ gān
+饼干|bǐng gān
+# 弹 tán
+弹琴|tán qín
+# 长 cháng (他长得很高 stays zhǎng via table)
+长城|cháng chéng
+长头发|cháng tóu fà
+长寿面|cháng shòu miàn
+长靴|cháng xuē
+多长时间|duō cháng shí jiān
+很长时间|hěn cháng shí jiān
+花太长时间|huā tài cháng shí jiān
+# 地 dì (all 地 in pool are noun dì; substring safe)
+地|dì
+铺地砖|pū dì zhuān
+尽地主之谊|jìn dì zhǔ zhī yì
+# 都 dū (都写完了/都在打折 stay dōu via table)
+成都|chéng dū
+首都|shǒu dū
+# 只 zhī in 一只猫 (只 alone stays zhǐ)
+一只猫|yī zhī māo
+# 差 chā / chāi (差不多 stays chà via table)
+出差|chū chāi
+时差|shí chā
+倒时差|dào shí chā
+# 好 hào (most 好 stay hǎo via table)
+好奇|hào qí
+爱好|ài hào
+# 着 zháo (忙着做什么 stays zhe via table)
+着急|zháo jí
+# 得 de as structural particle (觉得/记得/聊得很好/...); table gives dé
+得|de
+# 了 liǎo (other 了 stay le)
+知了|zhī liǎo
+# 为 wéi (为了/因为 stay wèi)
+作为|zuò wéi
+# 待 dāi (招待会 stays dài)
+少待在家|shǎo dāi zài jiā
+待在一起|dāi zài yī qǐ
+# 系 xi neutral in 没关系 (外语系 stays xì)
+没关系|méi guān xi
+
+# ===================== neutral-tone words =====================
+东西|dōng xi
+漂亮|piào liang
+喜欢|xǐ huan
+朋友|péng you
+事情|shì qing
+消息|xiāo xi
+清楚|qīng chu
+眼睛|yǎn jing
+胳膊|gē bo
+蘑菇|mó gu
+衣服|yī fu
+萝卜|luó bo
+豆腐|dòu fu
+玫瑰|méi gui
+休息|xiū xi
+明白|míng bai
+舒服|shū fu
+知道|zhī dao
+月亮|yuè liang
+聪明|cōng ming
+头发|tóu fà
+
+# ===================== reduplication (2nd neutral) =====================
+妈妈|mā ma
+爸爸|bà ba
+爷爷|yé ye
+弟弟|dì di
+妹妹|mèi mei
+谢谢|xiè xie
+看看|kàn kan
+试试|shì shi
+尝尝|cháng chang
+疼不疼|téng bu teng
+
+# ===================== 儿-suffix (儿 = neutral rhotic) =====================
+# (儿子 / 幼儿园 keep 儿=ér via table)
+一下儿|yī xià er
+一会儿|yī huì er
+一点儿|yī diǎn er
+有点儿|yǒu diǎn er
+一起玩儿|yī qǐ wán er
+休息一下儿|xiū xi yī xià er
+吃一点儿|chī yī diǎn er
+喝一下儿水|hē yī xià er shuǐ
+快一点儿|kuài yī diǎn er
+慢一点儿|màn yī diǎn er
+晚一点儿|wǎn yī diǎn er
+短点儿|duǎn diǎn er
+哪儿|nǎ er
+没错儿|méi cuò er
+拍花儿|pāi huā er
+我一会儿去|wǒ yī huì er qù
+我们怎么去那儿|wǒ men zěn me qù nà er
+我去一会儿|wǒ qù yī huì er

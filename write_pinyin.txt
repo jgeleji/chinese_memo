@@ -369,6 +369,7 @@
 姐	jiě
 姑	gū
 委	wěi
+威	wēi
 娄	lóu
 婆	pó
 婚	hūn
@@ -427,6 +428,7 @@
 尼	ní
 尽	jǐn
 局	jú
+屁	pì
 层	céng
 居	jū
 屯	tún
@@ -792,6 +794,7 @@
 玫	méi
 环	huán
 现	xiàn
+珍	zhēn
 珠	zhū
 班	bān
 球	qiú
@@ -924,6 +927,7 @@
 绿	lǜ
 网	wǎng
 罗	luō
+置	zhì
 羊	yáng
 美	měi
 羔	gāo
@@ -948,6 +952,7 @@
 肘	zhǒu
 肚	dù
 肠	cháng
+股	gǔ
 育	yù
 胖	pàng
 胡	hú
@@ -1050,6 +1055,7 @@
 议	yì
 记	jì
 讲	jiǎng
+设	shè
 证	zhèng
 诉	sù
 诊	zhěn
@@ -1229,6 +1235,7 @@
 鸟	niǎo
 鸡	jī
 鸭	yā
+鹅	é
 麦	mài
 麻	má
 黄	huáng
