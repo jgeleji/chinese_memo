@@ -16,6 +16,12 @@
 // interrupted block leaves no trace. This mirrors questions.cpp's
 // ask_gap_block15 and write_sdl.cpp's block engine.
 //
+// KNOWN/UNKNOWN VERDICT: the FIRST ask of a word in the block freezes it -
+// right the first time = known ("ok"), wrong the first time = unknown
+// ("again"). Later asks in the same block (after a restart) are tallied but
+// CANNOT flip the verdict. While the current question is that deciding ask,
+// a red square + "this one counts" is drawn top-right (state line: decide=1).
+//
 // Data files (in the working directory):
 //   tones_generated.txt  word|toneless pinyin|tone digits|conf|source
 //                        (produced by tools/tonegen.py; conf LOW => the word
@@ -40,7 +46,7 @@
 //   State line:
 //     WAIT seq=N phase=answer|result|recap frame=F word=<chi> syl=<i>/<n>
 //       answers=<d...> correct=<d...> block=<b> pos=<p>/<tot> pass=<p>
-//       restarts=<r> [warn=1] [ok=1|ok=0]
+//       restarts=<r> [warn=1] [decide=1] [ok=1|ok=0]
 // ---------------------------------------------------------------------------
 
 #include <algorithm>
@@ -715,6 +721,9 @@ struct BlockItem
 	int ncorrect, nwrong;
 	long long last_ask;
 	long long last_good;
+	bool first_ok;      // was the FIRST ask in this block correct? this alone
+	                    // decides the known/unknown verdict; later asks in the
+	                    // same block (after a restart) cannot flip it
 };
 
 static std::vector<BlockItem> g_block;
@@ -820,6 +829,7 @@ static void build_block(void)
 		it.wi = blk[i];
 		it.ncorrect = it.nwrong = 0;
 		it.last_ask = it.last_good = -1;
+		it.first_ok = false;
 		g_block.push_back(it);
 	}
 	g_block_pos = 0;
@@ -858,13 +868,14 @@ static void finish_block(void)
 {
 	++g_block_no;
 	size_t nweak = 0;
-	// one tally per word, applied in ONE write: verdict = more correct than
-	// wrong replies inside the block
+	// one tally per word, applied in ONE write: the known/unknown verdict is
+	// the result of the word's FIRST ask in this block (first_ok); later asks
+	// only feed the ok/fail tallies
 	for(size_t i = 0; i < g_block.size(); ++i)
 	{
 		BlockItem& it = g_block[i];
 		ToneState& st = g_state[g_words[it.wi].chi];
-		bool ok = it.ncorrect > it.nwrong;
+		bool ok = it.first_ok;
 		st.last_seq = it.last_ask;
 		st.correct = ok;
 		st.ok = it.ncorrect;
@@ -896,6 +907,9 @@ static void do_finish(void)
 	}
 	g_seq++;
 	BlockItem& it = g_block[g_block_pos];
+	// the FIRST ask of this word in this block freezes its verdict; later
+	// asks (after a restart) are tallied but cannot flip known/unknown
+	bool first_ask = (it.last_ask < 0);
 	it.last_ask = g_seq;
 
 	bool ok = true;
@@ -917,6 +931,7 @@ static void do_finish(void)
 		it.nwrong++;
 		g_result_ok = false;
 	}
+	if(first_ask) it.first_ok = ok;
 	g_phase = PH_RESULT;
 	g_done_until = SDL_GetTicks() + (ok ? 800 : 2200);
 }
@@ -1111,6 +1126,11 @@ static std::string build_state_line(void)
 		g_block_no + 1, g_block_pos + 1, g_block.size(), g_pass + 1, g_restarts);
 	std::string s(buf);
 	if(w.low) s += " warn=1";
+	// decide=1 while the current question is the word's FIRST ask in this
+	// block, i.e. the ask that freezes the known/unknown verdict
+	if(g_phase == PH_ANSWER && g_block_pos < g_block.size()
+	   && g_block[g_block_pos].last_ask < 0)
+		s += " decide=1";
 	if(g_phase == PH_RESULT) s += g_result_ok ? " ok=1" : " ok=0";
 	return s;
 }
@@ -1184,12 +1204,30 @@ static void draw_scene(void)
 		draw_text_centered(prog, COL_DIM, g_w / 2, prog_px + 14, prog_px);
 	}
 
+	// --- "this ask decides" warning: the known/unknown verdict of a word is
+	// frozen by its FIRST ask in the block; while the current question is
+	// that deciding ask, show a red square + label top-right ---
+	if(g_phase == PH_ANSWER && g_block_pos < g_block.size()
+	   && g_block[g_block_pos].last_ask < 0)
+	{
+		int m = std::max(16, g_w / 40);
+		int s = std::max(16, g_w / 45);
+		int cy = prog_px + 14;              // same line as the progress text
+		int sx = g_w - m - s;
+		fill_rect(sx, cy - s / 2, s, s, COL_FAIL);
+		std::string lab = "this one counts";
+		int lpx = std::max(14, g_w / 52);
+		double lw = measure_text(lab, lpx);
+		draw_text(lab, COL_FAIL, (int)(sx - 10 - lw), cy - lpx / 2, lpx);
+	}
+
 	if(g_phase == PH_RECAP)
 	{
-		// summary screen (100 words do not fit on one screen: show counts)
+		// summary screen (100 words do not fit on one screen: show counts);
+		// "to review" = words whose FIRST ask in the block was wrong
 		size_t nweak = 0;
 		for(size_t i = 0; i < g_block.size(); ++i)
-			if(g_block[i].ncorrect <= g_block[i].nwrong) ++nweak;
+			if(!g_block[i].first_ok) ++nweak;
 		int big = std::max(28, g_w / 22);
 		draw_text_centered("Block " + std::to_string(g_block_no) + " complete",
 			COL_TEXT, g_w / 2, g_h / 3, big);

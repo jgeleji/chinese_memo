@@ -21,6 +21,12 @@
 #   wrong : deliberately mis-tone one word; verify the result is ok=0 and that
 #           the next FINISH restarts the block at word 1 (pos back to 1,
 #           restarts +1) instead of advancing.
+#   verdict: the known/unknown verdict is frozen by a word's FIRST ask in the
+#           block. pass 1: W1 right (locks ok), W2 wrong (locks again) ->
+#           restart; pass 2: W1 wrong again (must STAY ok) -> restart;
+#           pass 3: all right (W2 right on its 2nd ask must STAY again).
+#           Also checks the decide=1 state-line flag (first ask only) and that
+#           the ok/fail tallies keep the raw counts.
 #
 # Usage: python3 tools/tonedrive.py [--binary <tone_sdl>] [test...]
 
@@ -302,17 +308,133 @@ def test_wrong(binary, base):
     check("wrong.restarted", restart_seen, "no restart observed")
 
 
+def test_verdict(binary, base):
+    # The known/unknown verdict is frozen by a word's FIRST ask in the block.
+    # Scenario (the block is deterministic, every pass re-asks the same words):
+    #   pass 1: W1 right (first ask -> locks "ok"),
+    #           W2 wrong (first ask -> locks "again") -> restart
+    #   pass 2: W1 wrong again -> verdict MUST stay "ok" -> restart
+    #   pass 3: everything right -> W2 right on its 2nd ask MUST stay "again";
+    #           clean pass -> recap -> tone_status.txt written
+    d = make_testdir(base, "ttest_verdict")
+    eng = ToneEngine(binary, d, os.path.join(d, "keys.txt"),
+                     os.path.join(d, "state.txt"))
+    fail0 = len(FAIL)
+    w1 = w2 = None
+    asked = set()            # words seen so far (for first-ask detection)
+    decide_seen = {}         # (word, pass) -> decide flag on first sighting
+    first_ask = []           # (word, pass, has_decide) of each word's first ask
+    reasks = []              # (word, pass, has_decide) of every later ask
+    results = []             # (word, ok, pass) observed in the result phase
+    saw_recap = False
+    end = time.time() + 600.0
+    last_sig = None
+    while eng.alive() and time.time() < end:
+        st = eng.read_state()
+        if st is None:
+            time.sleep(0.01)
+            continue
+        s = eng.sig(st)
+        if s == last_sig:
+            time.sleep(0.005)
+            continue
+        last_sig = s
+        ph = st.get("phase")
+        word = st.get("word")
+        p = int(st.get("pass", "1"))
+        pos = int(st.get("pos", "1/1").split("/")[0])
+        if ph == "answer":
+            key = (word, p)
+            has_decide = st.get("decide") == "1"
+            if key not in decide_seen:
+                decide_seen[key] = has_decide
+                if word in asked:
+                    reasks.append((word, p, has_decide))
+                else:
+                    asked.add(word)
+                    first_ask.append((word, p, has_decide))
+            # the scenario: mis-tone pass1/word2 and pass2/word1
+            wrong = 0 if ((p == 1 and pos == 2) or (p == 2 and pos == 1)) \
+                else None
+            if p == 1 and pos == 1:
+                w1 = word
+            elif p == 1 and pos == 2:
+                w2 = word
+            eng.send(*answer_batch(st, wrong_at=wrong))
+        elif ph == "result":
+            results.append((st.get("word"), st.get("ok") == "1", p))
+            eng.send("@FINISH")
+        elif ph == "recap":
+            saw_recap = True
+            break
+    eng.quit()
+    eng.stop()
+
+    check("verdict.reached-recap", saw_recap or not eng.alive(),
+          "alive=%s" % eng.alive())
+    check("verdict.found-words", w1 is not None and w2 is not None and w1 != w2,
+          "w1=%s w2=%s" % (w1, w2))
+    # decide flag: exactly on a word's first ask in the block, never on a re-ask
+    bad_first = [t for t in first_ask if not t[2]]
+    bad_reask = [t for t in reasks if t[2]]
+    check("verdict.decide-on-first-ask", bool(first_ask) and not bad_first,
+          str(bad_first[:3]))
+    check("verdict.no-decide-on-reask", not bad_reask, str(bad_reask[:3]))
+    # the scenario's re-asks must have been observed (W1 x2, W2 x1)
+    check("verdict.reasks-seen",
+          (w1, 2) in decide_seen and (w1, 3) in decide_seen
+          and (w2, 3) in decide_seen,
+          "w1=%s w2=%s" % (w1, w2))
+    # the result phases match the scenario exactly
+    r_w1 = [(p, ok) for (wd, ok, p) in results if wd == w1]
+    r_w2 = [(p, ok) for (wd, ok, p) in results if wd == w2]
+    check("verdict.results",
+          r_w1 == [(1, True), (2, False), (3, True)]
+          and r_w2 == [(1, False), (3, True)],
+          "w1=%s w2=%s" % (r_w1, r_w2))
+    # verdicts as persisted: word|last_seq|ok|fail|verdict
+    status = os.path.join(d, "tone_status.txt")
+    if os.path.exists(status):
+        rows = {}
+        with open(status, encoding="utf-8") as f:
+            for ln in f:
+                parts = ln.strip().split("|")
+                if len(parts) == 5:
+                    rows[parts[0]] = (int(parts[2]), int(parts[3]), parts[4])
+        v1 = rows.get(w1)
+        v2 = rows.get(w2)
+        # W1: right first (locks ok) although wrong later
+        check("verdict.W1-stays-ok", v1 is not None and v1[2] == "ok",
+              "W1 first ask right, later wrong: %s" % (v1,))
+        # W2: wrong first (locks again) although right later
+        check("verdict.W2-stays-again", v2 is not None and v2[2] == "again",
+              "W2 first ask wrong, later right: %s" % (v2,))
+        # the ok/fail tallies keep the raw counts:
+        #   W1 right,wrong,right = 2 ok 1 fail;  W2 wrong,right = 1 ok 1 fail
+        check("verdict.tallies-kept",
+              v1 is not None and v1[0] == 2 and v1[1] == 1
+              and v2 is not None and v2[0] == 1 and v2[1] == 1,
+              "W1=%s W2=%s" % (v1, v2))
+    else:
+        check("verdict.status-written", False, "no tone_status.txt")
+    if not FAIL:
+        print("verdict: PASS (W1=ok and W2=again locked by first ask; "
+              "re-asks cannot flip)")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--binary", default="/tmp/opencode/cm_build/tone_sdl")
-    ap.add_argument("tests", nargs="*", default=["smoke", "block", "wrong"])
+    ap.add_argument("tests", nargs="*",
+                    default=["smoke", "block", "wrong", "verdict"])
     args = ap.parse_args()
     if not os.path.exists(args.binary):
         print("no binary at %s" % args.binary)
         return 2
     base = "/tmp/opencode/tdrive"
     os.makedirs(base, exist_ok=True)
-    tmap = {"smoke": test_smoke, "block": test_block, "wrong": test_wrong}
+    tmap = {"smoke": test_smoke, "block": test_block, "wrong": test_wrong,
+            "verdict": test_verdict}
     for name in args.tests:
         print("--- %s" % name)
         tmap[name](args.binary, base)

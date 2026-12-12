@@ -86,12 +86,22 @@ the writing app's is `WRITE_PORT.md`. Those facts are NOT repeated here.
   is seeded but unused — add shuffling only if truly wanted).
 - A wrong FINISH restarts the block at word 1 (pos → 1, pass++, restarts++);
   the block ends on one CLEAN pass → recap screen → next block on any tap.
+- **Known/unknown verdict**: the FIRST ask of a word in the block freezes it —
+  right the first time = known (`ok`), wrong the first time = unknown
+  (`again`). Later asks in the same block (after a restart) are tallied but
+  CANNOT flip the verdict (`BlockItem::first_ok`). While the current question
+  is that deciding ask, a **red square + "this one counts"** is drawn
+  top-right (state line: `decide=1`); the recap's "to review" count uses the
+  same rule.
 - `CM_TBLOCK_MAX=n`: quit (rc 0) after n completed blocks (driver contract).
 
 ## 4. Progress file
 
-- `tone_status.txt`: `word|last_seq|ok|fail|verdict` per word (verdict is
-  `ok` or `again`; ok/fail = correct/wrong replies inside the block).
+- `tone_status.txt`: `word|last_seq|ok|fail|verdict` per word. The verdict
+  (`ok` = known / `again` = unknown) is the result of the word's **first ask
+  in the block** and cannot be flipped by later asks; ok/fail stay the raw
+  correct/wrong reply counts inside the block (informational only — block
+  selection uses `last_seq`, not these).
 - Written **ONLY at block end** (`write_status`), so an interrupted block
   leaves no trace. Atomic whole-file rewrite: `.tmp` → rename, old file kept
   as `.bak`. Rows only for words that were asked at least once.
@@ -112,18 +122,25 @@ the writing app's is `WRITE_PORT.md`. Those facts are NOT repeated here.
 - State line (single line, rewritten every frame, atomically):
   `WAIT seq=N phase=answer|result|recap frame=F word=<chi> syl=i/n
   answers=<d...> correct=<d...> block=b pos=p/tot pass=p restarts=r
-  [warn=1] [ok=1|ok=0]` — `answers` is per-syllable chosen tone (0 = unset,
-  1–5 = tapped), `correct` the answer key; `ok=` appears in the result phase.
+  [warn=1] [decide=1] [ok=1|ok=0]` — `answers` is per-syllable chosen tone
+  (0 = unset, 1–5 = tapped), `correct` the answer key; `decide=1` appears in
+  the answer phase exactly while the current question is the word's FIRST ask
+  in the block (the verdict-deciding ask, red square on screen); `ok=`
+  appears in the result phase.
 - stderr hooks: `INFO: chinese_tones: words=N window=WxH`,
   `tblock no=N words=N new=N`, `tbdone no=N pass=N weak=N`, and one
   `TRECAP|chi|tones|ok|again|c/t` line per word at block end.
 - Driver: `python3 tools/tonedrive.py [--binary <tone_sdl>] [smoke block
-  wrong]` — all three tests pass:
+  wrong verdict]` — all four tests pass (19 checks):
   - smoke: 6 words answered correctly, state contract intact;
   - block (`CM_TBLOCK_MAX=1`): 100 words → recap reached, `tone_status.txt`
     has 100 rows × 5 fields;
   - wrong: mis-tone one word → result ok=0 → FINISH restarts the block
-    (pos back to 1, restarts +1).
+    (pos back to 1, restarts +1);
+  - verdict: W1 right-then-wrong keeps `ok`, W2 wrong-then-right keeps
+    `again` (first ask freezes the verdict, re-asks cannot flip it);
+    `decide=1` seen on every first ask and never on a re-ask; raw ok/fail
+    tallies kept (W1 = 2 ok 1 fail, W2 = 1 ok 1 fail).
 - Test-dir quirks: run with `SDL_VIDEODRIVER=dummy`; a test dir needs an
   `assets/` symlink (font) and a copy of `tones_generated.txt`; NEVER run
   the app in the repo dir itself (it would write tone_status.txt there).
