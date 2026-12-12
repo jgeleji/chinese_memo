@@ -1152,6 +1152,21 @@ static void write_state_line(void)
 // drawing the scene
 // ---------------------------------------------------------------------------
 
+// how a tone is DISPLAYED (buttons + syllable badges): the tone contour as a
+// mark instead of a digit - 1 high level, 2 rising, 3 dipping, 4 falling,
+// 5 neutral = no tone mark. Internal data and the state line stay digits.
+static std::string tone_mark(int n)
+{
+	switch(n)
+	{
+	case 1:  return "—";
+	case 2:  return "/";
+	case 3:  return "v";
+	case 4:  return "\\";
+	default: return "(no tone)";
+	}
+}
+
 static void draw_syllable_row(void)
 {
 	const ToneWord& w = cur_word();
@@ -1177,14 +1192,14 @@ static void draw_syllable_row(void)
 		int px = fit_px(w.sylls[i], r.w - 16, std::max(20, r.h / 3));
 		draw_text_centered(w.sylls[i], fg, r.x + r.w / 2, r.y + r.h / 2 - (answered ? r.h / 8 : 0), px);
 
-		// the chosen tone as a digit badge under the syllable
+		// the chosen tone as a contour-mark badge under the syllable
 		if(answered || g_phase == PH_RESULT)
 		{
 			int shown = g_phase == PH_RESULT ? (w.tones[i] - '0') : g_answer[i];
 			Uint32 bcol = (g_phase == PH_RESULT && g_wrong[i]) ? COL_FAIL
 				: (g_phase == PH_RESULT ? COL_OK : COL_ACCENT);
-			std::string badge = std::to_string(shown);
-			int bpx = std::max(16, r.h / 5);
+			std::string badge = tone_mark(shown);
+			int bpx = fit_px(badge, r.w - 12, std::max(16, r.h / 5));
 			draw_text_centered(badge, bcol, r.x + r.w / 2, r.y + r.h * 3 / 4, bpx);
 		}
 	}
@@ -1258,15 +1273,16 @@ static void draw_scene(void)
 		draw_text_centered(hint, COL_DIM, g_w / 2, g_hint_cy, hpx);
 	}
 
-	// tone buttons: big digits 1..5
+	// tone buttons: the contour marks — / v \ and (no tone)
 	for(int i = 0; i < 5; ++i)
 	{
 		const SDL_Rect& r = g_tone_btns[i];
 		fill_rect(r.x, r.y, r.w, r.h, COL_BTN);
 		bool active = (g_phase == PH_ANSWER && g_answer[g_cur_syl] == i + 1);
 		draw_rect_border(r.x, r.y, r.w, r.h, 2, active ? COL_ACCENT : COL_BTNBRD);
-		int bpx = std::max(24, r.h / 2);
-		draw_text_centered(std::to_string(i + 1), active ? COL_ACCENT : COL_TEXT,
+		std::string lab = tone_mark(i + 1);
+		int bpx = fit_px(lab, r.w - 16, std::max(24, r.h / 2));
+		draw_text_centered(lab, active ? COL_ACCENT : COL_TEXT,
 			r.x + r.w / 2, r.y + r.h / 2, bpx);
 	}
 

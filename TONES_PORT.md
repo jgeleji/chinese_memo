@@ -71,10 +71,14 @@ the writing app's is `WRITE_PORT.md`. Those facts are NOT repeated here.
 
 - Layout (portrait): progress line at top, hanzi centred in the upper band,
   a row of syllable boxes (toneless pinyin, one box per syllable), a hint
-  line, five tone buttons with ASCII digits **1–5 only**, and FINISH.
-  The CURRENT syllable has a red border; tapping a syllable box jumps the
-  marker there; an answered syllable shows a green bg + its tone-number
-  badge. FINISH stays dimmed until every syllable is answered.
+  line, five tone buttons, and FINISH. The buttons show the **tone contour
+  marks**, not digits: `—` (1 high level), `/` (2 rising), `v` (3 dipping),
+  `\` (4 falling), `(no tone)` (5 neutral) — see `tone_mark()`; internal
+  data and the state line stay digits. The CURRENT syllable has a red
+  border; tapping a syllable box jumps the marker there; an answered
+  syllable shows a green bg + its contour-mark badge (fitted with `fit_px`,
+  so `(no tone)` shrinks in narrow boxes). FINISH stays dimmed until every
+  syllable is answered.
 - LOW-confidence words: "! this reading may vary" under the hanzi.
 - FINISH grades the whole word: PH_RESULT colours each syllable box
   green/red and shows the correct digit on mistakes; one tap advances.
