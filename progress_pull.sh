@@ -6,14 +6,15 @@
 # adb if you reinstall and want to keep it.
 #
 # usage: ./progress_pull.sh [app] [target-file]
-#   app: quiz (default) | write | all
+#   app: quiz (default) | write | tones | all
 set -e
 ADB=${ADB:-$HOME/android-sdk/platform-tools/adb}
 case "${1:-quiz}" in
 	quiz)  PKG=com.geleji.chinesememo;  REMOTE=status1.txt; OUT=${2:-status1.txt} ;;
 	write) PKG=com.geleji.chinesewrite; REMOTE=wstatus.txt; OUT=${2:-wstatus.txt} ;;
-	all)   "$0" quiz; "$0" write; exit $? ;;
-	*)     echo "unknown app: $1 (quiz | write | all)" >&2; exit 2 ;;
+	tones) PKG=com.geleji.chinesetones; REMOTE=tone_status.txt; OUT=${2:-tone_status.txt} ;;
+	all)   "$0" quiz; "$0" write; "$0" tones; exit $? ;;
+	*)     echo "unknown app: $1 (quiz | write | tones | all)" >&2; exit 2 ;;
 esac
 TMP=$(mktemp)
 $ADB exec-out "run-as $PKG cat files/$REMOTE" > "$TMP"

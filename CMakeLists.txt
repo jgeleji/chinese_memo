@@ -140,6 +140,14 @@ if(ANDROID OR BUILD_SDL_PC)
 		)
 		target_include_directories(chinesewrite_sdl PRIVATE ${CMAKE_SOURCE_DIR}/third_party)
 		target_link_libraries(chinesewrite_sdl SDL2::SDL2)
+
+		# the tone-practice app (chinese tones): one TU, its own SDL_main
+		# wrapper that #includes tone_sdl.cpp (see main_sdl_tones.cpp)
+		add_library(chinesetones_sdl SHARED
+			main_sdl_tones.cpp
+		)
+		target_include_directories(chinesetones_sdl PRIVATE ${CMAKE_SOURCE_DIR}/third_party)
+		target_link_libraries(chinesetones_sdl SDL2::SDL2)
 	else()
 		add_executable(questions10_sdl
 			main_sdl_questions10.cpp
@@ -169,6 +177,12 @@ if(ANDROID OR BUILD_SDL_PC)
 		add_executable(write_sdl write_sdl.cpp)
 		target_include_directories(write_sdl PRIVATE ${CMAKE_SOURCE_DIR}/third_party)
 		target_link_libraries(write_sdl SDL2::SDL2-static SDL2::SDL2main)
+
+		# the tone-practice app (standalone: self-contained, shares no code
+		# with the quiz engine; tone_sdl.cpp carries its own main())
+		add_executable(tone_sdl tone_sdl.cpp)
+		target_include_directories(tone_sdl PRIVATE ${CMAKE_SOURCE_DIR}/third_party)
+		target_link_libraries(tone_sdl SDL2::SDL2-static SDL2::SDL2main)
 	endif()
 
 endif()

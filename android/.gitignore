@@ -5,8 +5,11 @@ app/build/
 app/.cxx/
 appwrite/build/
 appwrite/.cxx/
+apptones/build/
+apptones/.cxx/
 local.properties
 
 # unpacked from the game sources by the syncAppAssets task
 app/src/main/assets/
 appwrite/src/main/assets/
+apptones/src/main/assets/
